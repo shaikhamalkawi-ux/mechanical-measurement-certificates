@@ -125,6 +125,10 @@ def main():
     if rows: parent.write_csv(out/'conditional_bounds.csv',rows)
     plot(out,curves,admitted)
     qa=dict(status='NATIVE_GUIDED_COMPLETE' if len(admitted)==6 else 'PARTIAL_OR_HOLD',engine='MuJoCo',version=mj.__version__,physical_cases=6,grid_runs=18,native_sampled_rows=len(native_rows),native_states=sum(q['native_steps'] for q in audits),admitted_cases=admitted,controls_pass=controls,scenario_rows=len(rows),exact_motion_nesting_checks=6*len(rows),exact_work_containment_checks=len(rows),dp_enumeration_checks=ndp,summary=parent.summary(rows),grid_checks=grids,maximum_force_law_error_N=max(q['max_friction_law_N'] for q in audits),maximum_force_balance_error_N=max(q['max_force_balance_N'] for q in audits),maximum_abs_native_work_energy_residual_J=max(abs(q['work_energy_residual_J']) for q in audits),scope=D['claim'])
+    def json_scalar(o):
+        if isinstance(o,np.generic): return o.item()
+        raise TypeError(type(o).__name__)
+    qa=json.loads(json.dumps(qa,default=json_scalar,allow_nan=False))
     parent.dump(out/'QA.json',qa);parent.dump(out/'ENVIRONMENT.json',dict(python=sys.version,platform=platform.platform(),mujoco=mj.__version__,numpy=np.__version__,scipy=scipy.__version__))
     print(json.dumps(qa,indent=2,allow_nan=False))
 if __name__=='__main__':main()
