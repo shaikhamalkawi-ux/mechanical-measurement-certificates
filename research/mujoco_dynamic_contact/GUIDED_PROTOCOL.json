@@ -1,0 +1,42 @@
+{
+  "project": "56 H2A",
+  "status": "PROSPECTIVE_RESEARCH_ONLY",
+  "model": "One-degree-of-freedom guided mass with native MuJoCo load-independent joint frictionloss; equivalent force limit B=mu*nominal_load, not resolved surface contact or verified normal force.",
+  "parent_protocol_sha256": "2718ab5483de4a980d15dd7717aa90d7d3e52066b16ad5ca4955af170450e487",
+  "parent_commit": "8d82a79b0447e727065e71bb755793c25574b7e0",
+  "engine": "MuJoCo",
+  "version": "3.3.7",
+  "nominal_load_N": 9.81,
+  "frictionloss": "B=mu*9.81 N, stipulated; no normal contact.",
+  "solref": [
+    0.01,
+    1
+  ],
+  "solimp": [
+    0.9,
+    0.95,
+    0.001,
+    0.5,
+    2
+  ],
+  "reference_law": "a0=(Fdrive-c*v)/m; ar=-2*v/(solimp[1]*solref[0]); f=clip(m*solimp[0]*(ar-a0),-B,B). Single scalar inertia m, zero position residual; documented convex constraint specialization, not ideal Coulomb complementarity.",
+  "reference_solver": {
+    "method": "DOP853",
+    "rtol": 1e-10,
+    "atol": 1e-12,
+    "max_step": 0.001
+  },
+  "gates": {
+    "native_balance_max_N": 1e-7,
+    "friction_cap_excess_max_N": 0.000001,
+    "friction_law_max_N": 0.000001,
+    "actuator_law_max_N": 1e-7,
+    "energy_balance_over_scale": 0.01,
+    "reference_fine_x_over_A": 0.01,
+    "reference_fine_F_over_kA": 0.01,
+    "reference_fine_work_over_scale": 0.01,
+    "net_friction_work_max_J": 1e-8
+  },
+  "reuse": "All original mass, drive, damping, grids, common sample spacing, quantization, uncertainty, missingness, thresholds, work boxes, and exact scalar/DP calculations remain from the frozen parent protocol. The normal-contact gates are not passed or relaxed: they are inapplicable to a different joint-friction model. Original failed experiment remains HOLD. New model and gates frozen before the first guided run.",
+  "claim": "Numerical conformance and hypothetical data-availability diagnostic only. No measured/calibrated sensor error, real surface friction, safety, or improved decisions assumed."
+}
