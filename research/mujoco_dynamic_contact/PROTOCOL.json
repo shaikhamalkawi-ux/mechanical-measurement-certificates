@@ -1,0 +1,102 @@
+{
+  "project": "56 H2A",
+  "scope": "Research-only pilot; hypothetical rigid block, planar sliding/vertical translation, native compliant contact, no experimental calibration or field validation; no manuscript promotion.",
+  "engine": "MuJoCo",
+  "version": "3.3.7",
+  "mass_kg": 1,
+  "gravity_m_s2": 9.81,
+  "spring_N_m": 400,
+  "horizontal_damping_N_s_m": 2,
+  "vertical_damping_N_s_m": 2,
+  "actuator_displacement_amplitude_m": 0.04,
+  "actuator_force_limit_N": 40,
+  "geometry_half_size_m": [
+    0.04,
+    0.03,
+    0.025
+  ],
+  "friction": [
+    0,
+    0.2,
+    0.5
+  ],
+  "frequency_Hz": [
+    0.5,
+    2
+  ],
+  "cycles": 3,
+  "settle_s": 1,
+  "timesteps_s": [
+    0.001,
+    0.0005,
+    0.00025
+  ],
+  "sample_s": 0.02,
+  "contact": {
+    "solref": "0.01 1",
+    "solimp": "0.9 0.95 0.001",
+    "cone": "elliptic",
+    "solver": "Newton",
+    "integrator": "implicitfast",
+    "iterations": 100,
+    "tolerance": 1e-10
+  },
+  "gates": {
+    "force_balance_max_N": 1e-7,
+    "cone_excess_max_N": 0.000001,
+    "normal_max_deviation_fraction": 0.1,
+    "normal_mean_deviation_fraction": 0.05,
+    "medium_fine_x_over_A": 0.02,
+    "medium_fine_F_over_kA": 0.02,
+    "medium_fine_work_over_scale": 0.01,
+    "frictionless_fine_analytic_x_over_A": 0.01
+  },
+  "quantization_scale": 1000000000,
+  "error_allowances": [
+    {
+      "x_m": 0.00025,
+      "F_N": 0.25
+    },
+    {
+      "x_m": 0.0005,
+      "F_N": 0.5
+    }
+  ],
+  "missing_fractions": [
+    0,
+    0.1,
+    0.3
+  ],
+  "missing_positions": [
+    0.15,
+    0.5,
+    0.85
+  ],
+  "patterns": [
+    "ramp",
+    "tent"
+  ],
+  "missing_displacement_assumption_m": [
+    -0.15,
+    0.15
+  ],
+  "missing_drive_force_assumption_N": [
+    -40,
+    40
+  ],
+  "illustrative_thresholds": {
+    "x": {
+      "R": 0.06,
+      "T": 0.3,
+      "E": 0.06
+    },
+    "F": {
+      "R": 20,
+      "T": 80,
+      "E": 10
+    }
+  },
+  "sampling_note": "Use fine-grid samples only after same-time grid and analytic controls. Round both reference channels to nine decimal places before injecting exact integer error; bounds apply to that sampled reference and stated assumptions, not continuous trajectories. One retained endpoint pair and one contiguous interior gap. Independent marginal boxes for work, not correlated drift work certification.",
+  "work": "Signed sampled trapezoidal actuator work on moving block; not contact dissipation. Exact min/max over two-channel independent boxes by corner dynamic programming. Missing displacement envelope is stipulated, not a physical calibration or fitted bound.",
+  "kernel_sha256": "90d1fc14334052ded88b62b5a61b5be57fe0f8dbb0f8820f2c040f600b6b4aaa"
+}

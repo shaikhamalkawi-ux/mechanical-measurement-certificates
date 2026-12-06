@@ -1,0 +1,45 @@
+name: Native MuJoCo dynamic contact pilot
+on:
+  push:
+    branches: ['research/mujoco-dynamic-contact-pilot']
+    paths: ['research/mujoco_dynamic_contact/**', '.github/workflows/mujoco-dynamic-contact.yml']
+permissions:
+  contents: read
+jobs:
+  native-mujoco:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    env:
+      MUJOCO_GL: disable
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned engine
+        shell: bash
+        run: |
+          mkdir -p outputs/run1 outputs/run2
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends libgl1 libglfw3 2>&1 | tee outputs/NATIVE_LIBRARIES.txt
+          python -m pip install mujoco==3.3.7 numpy==2.2.6 matplotlib==3.10.3 2>&1 | tee outputs/INSTALL_LOG.txt
+          python -m pip freeze > outputs/ENVIRONMENT_FREEZE.txt
+      - name: Execute frozen native panel and exact replay
+        shell: bash
+        run: |
+          python research/mujoco_dynamic_contact/run_native.py outputs/run1 2>&1 | tee outputs/RUN1_LOG.txt
+          python research/mujoco_dynamic_contact/run_native.py outputs/run2 2>&1 | tee outputs/RUN2_LOG.txt
+          python research/mujoco_dynamic_contact/verify_replay.py outputs/run1 outputs/run2 | tee outputs/REPLAY_QA.json
+      - name: Archive all outcomes including failures
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mujoco-dynamic-contact-pilot
+          path: |
+            outputs/
+            research/mujoco_dynamic_contact/
+          retention-days: 14
+          if-no-files-found: error
