@@ -48,7 +48,7 @@ def native(mu,freq,dt,out):
     mod=mj.MjModel.from_xml_string(xml); data=mj.MjData(mod)
     assert mod.nq==mod.nv==mod.nu==1
     assert abs(mod.body_mass[1]-m)<1e-12 and abs(mod.dof_frictionloss[0]-B)<1e-12
-    assert np.allclose(mod.jnt_solreffriction[0],D['solref']) and np.allclose(mod.jnt_solimpfriction[0],D['solimp'])
+    assert np.allclose(mod.dof_solref[0],D['solref']) and np.allclose(mod.dof_solimp[0],D['solimp'])
     n=round(P['cycles']/freq/dt); stride=round(P['sample_s']/dt)
     assert n%stride==0
     rows=[]; maxbal=maxlaw=maxact=maxcap=maxx=0.; pospower=0; maxF=0.; prev=None
