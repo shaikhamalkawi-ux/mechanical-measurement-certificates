@@ -2,11 +2,11 @@
 
 Companion to **Sharp Mathematical Bounds for Incomplete and Uncertain Mechanical Measurements** (V96 Focused, author-review candidate). Browser edition 1.0.0.
 
-**Public companion v1.0.0.** This repository is public. The standalone HTML can be downloaded and run locally; GitHub Pages requires owner activation and live verification. This is a scoped computational companion to the author-review manuscript, not a published article or a claim of complete raw-source replication. No manuscript or original measurement files are included.
+**Public companion v1.0.0.** This repository is public. The standalone HTML can be downloaded and run locally; GitHub Pages is configured to publish from `main` / `docs`; the deployed URL must pass a live access check. This is a scoped computational companion to the author-review manuscript, not a published article or a claim of complete raw-source replication. No manuscript or original measurement files are included.
 
 ## Use the calculator
 
-Download [index.html](index.html) using GitHub's download control and open it in a modern browser. The intended live [GitHub Pages calculator](https://shaikhamalkawi-ux.github.io/mechanical-measurement-certificates/) becomes available only after Pages is enabled and the deployment succeeds.  The self-contained page requires no installation, account, external libraries or data transfer. Select an example or supply CSV data. Export an exact JSON report for review.
+Download [index.html](index.html) using GitHub's download control and open it in a modern browser. The [GitHub Pages calculator](https://shaikhamalkawi-ux.github.io/mechanical-measurement-certificates/) serves the same standalone HTML from `docs/index.html` after successful deployment.  The self-contained page requires no installation, account, external libraries or data transfer. Select an example or supply CSV data. Export an exact JSON report for review.
 
 - Motion bounds: exact retained values, independent intervals, or increment-bounded bias with independent residual intervals. Computes sharp individual lower bounds for range R, total variation T and excursion E. Conjunctions use individual minima. Disjunctions requiring joint feasibility use an exact rational pairwise LP for at most 12 retained samples; larger ambiguous requests remain unresolved. Bias allowance is constant per native sample step in the browser input interface.
 - Work interval: exact conditional open/closed sampled integral over explicit independent displacement-force boxes. Provide all native indices, including bounds for missing values.
@@ -16,7 +16,7 @@ The five CSV examples are synthetic. The default drift example gives R*=3, T*=4,
 
 ## Source code and replay
 
-`core.js`, `ui.js`, and `ui.html.in` are the browser source. `index.html` is the assembled standalone page. Run `python build.py` to rebuild it. `reproduction/` provides five scoped code routes (V90, V91, S32, V96D, V96E; V90 is a partial replay preparation pending EPFL data-rights confirmation) with selected original numerical scripts, source registers and derived evidence. The replay READMEs give commands and requirements. Original provider measurements must be acquired separately; no original raw traces, apparatus photos, private Drive locators, author-review manuscript or restricted author correspondence are redistributed. The public stage is not a claim that all historical experiments can be reproduced from this package alone. `reference/PROVENANCE.json` identifies selected original members and their hashes. The staged source registers omit private locator fields; their content and corresponding public-stage manifests are separate from the locked original evidence.
+`core.js`, `ui.js`, and `ui.html.in` are the browser source. `index.html` is the assembled standalone page. Run `python build.py` to rebuild both the root and Pages copies. `reproduction/` provides five scoped code routes (V90, V91, S32, V96D, V96E; V90 is a partial replay preparation pending EPFL data-rights confirmation) with selected original numerical scripts, source registers and derived evidence. The replay READMEs give commands and requirements. Original provider measurements must be acquired separately; no original raw traces, apparatus photos, private Drive locators, author-review manuscript or restricted author correspondence are redistributed. The public stage is not a claim that all historical experiments can be reproduced from this package alone. `reference/PROVENANCE.json` identifies selected original members and their hashes. The staged source registers omit private locator fields; their content and corresponding public-stage manifests are separate from the locked original evidence.
 
 ## Verification
 
@@ -32,7 +32,7 @@ Browser QA uses Chromium (install it or configure the executable path); in the o
 
 ## Deployment
 
-The independent public repository now contains the application and reviewed public materials. The owner must activate Settings → Pages → Deploy from a branch → main → /(root). Verify the resulting live page and examples while signed out; pin the exact repository commit or release in the article. Do not publish private evidence or the complete author-review ZIP. A permanent DOI is not yet minted.
+The independent public repository now contains the application and reviewed public materials. Pages build logs confirmed the configured source is `main` / `/docs`. The identical HTML is now stored at both `index.html` and `docs/index.html`; `docs/.nojekyll` prevents Jekyll processing. Keep Settings → Pages → Deploy from a branch → main → /docs. A successful deployment alone is not proof of live availability. Verify the resulting live page and examples while signed out; pin the exact repository commit or release in the article. Do not publish private evidence or the complete author-review ZIP. A permanent DOI is not yet minted.
 
 ## Rights and scope
 
