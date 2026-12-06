@@ -1,0 +1,26 @@
+{
+  "mode": "HTML content rendered in Chromium (navigation blocked by local policy)",
+  "browser_assertions": 17,
+  "checks": [
+    "Default drift OR exact certificate",
+    "Default exact minima 3,4,0",
+    "JSON certificate includes exact dual",
+    "Edited inputs invalidate report",
+    "AND not universal",
+    "Gap example bounds",
+    "Local CSV imported",
+    "Missing endpoint rejected",
+    "Open work bounds",
+    "Closed work bounds",
+    "Work exact report export",
+    "Identifiable example",
+    "Non-identifiable example",
+    "Identification report contains null work",
+    "Mobile no horizontal overflow",
+    "No uncaught JS errors",
+    "No external HTTP requests"
+  ],
+  "page_errors": [],
+  "external_http_requests": [],
+  "pass": true
+}

@@ -1,0 +1,20 @@
+{
+  "planned_sources": 40,
+  "verified_sources": 40,
+  "missing_sources": [],
+  "distinct_pair_arrays": 40,
+  "stored_pairs": 22840,
+  "mask_cases": 240,
+  "complete_controls": 40,
+  "exact_scenario_checks": 840,
+  "joint_range_travel_attainments": 840,
+  "integer_DP_checks": 1000,
+  "LP_checks": 100,
+  "partition_DP_checks": 840,
+  "max_float_DP_difference_um": 5.826450433232822e-13,
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "pandas": "2.2.3",
+  "physical_bound_verified": false
+}

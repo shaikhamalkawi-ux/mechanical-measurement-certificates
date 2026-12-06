@@ -1,0 +1,22 @@
+{
+  "exhaustive_integer_corner_checks": 800,
+  "enumerated_corner_paths": 75420,
+  "integer_affine_checks": 534,
+  "archive_sha256": "019ad4435ddb868b60d9a7ee5353767dad8a47f64522cc47753e5748521b05e6",
+  "workbook_hashes": 67,
+  "source_records": 59,
+  "matched_windows": 796,
+  "masks": 4776,
+  "single_and_paired_scenarios": 28656,
+  "v82_truth_parity": 4776,
+  "affine_numeric_checks": 9552,
+  "dependency_relaxed_checks": 28656,
+  "nested_checks": 14328,
+  "premise_satisfying_checks": 16610,
+  "premise_satisfying_contradictions": 0,
+  "decision_commit_sha256": "1e24ad4dbb71cb8314a5a7de8633221f16f31fdb19ab5bb97fe86bc443b17f4d",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "numba": "0.65.1",
+  "python": "3.13.5"
+}

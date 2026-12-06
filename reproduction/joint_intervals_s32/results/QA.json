@@ -1,0 +1,11 @@
+{
+  "exhaustive_interval_sequences": 9330,
+  "exhaustive_integer_paths": 111110,
+  "random_interval_sequences": 2000,
+  "random_integer_paths": 353793,
+  "source_files": 40,
+  "v91_exact_vector_parity": 840,
+  "joint_native_completions": 840,
+  "paired_threshold_comparisons": 4200,
+  "physical_error_bound_verified": false
+}

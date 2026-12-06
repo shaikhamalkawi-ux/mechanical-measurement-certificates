@@ -1,0 +1,66 @@
+{
+  "files": [
+    {
+      "file": "QA.json",
+      "first_sha256": "15684ac5970b2b805d1d35c9d7f3d053debd5e17e0f4cf73acc2d8b35237d7d3",
+      "replay_sha256": "15684ac5970b2b805d1d35c9d7f3d053debd5e17e0f4cf73acc2d8b35237d7d3",
+      "identical": true
+    },
+    {
+      "file": "archive_E_summary.csv",
+      "first_sha256": "c13c4485545475dfd0874e9e5110a6083393a7355b83775c211cdbc1af56445b",
+      "replay_sha256": "c13c4485545475dfd0874e9e5110a6083393a7355b83775c211cdbc1af56445b",
+      "identical": true
+    },
+    {
+      "file": "archive_metric_ledger.csv",
+      "first_sha256": "151f9327a84e4e1a489331d414bcd45ff282665a0eb4c5bbf41ae5d62b36db4f",
+      "replay_sha256": "151f9327a84e4e1a489331d414bcd45ff282665a0eb4c5bbf41ae5d62b36db4f",
+      "identical": true
+    },
+    {
+      "file": "certificate_inputs.jsonl",
+      "first_sha256": "216cdf6daf3964200fc73536fcc9304e6693b69cd5a80f94117169885b1ab14a",
+      "replay_sha256": "216cdf6daf3964200fc73536fcc9304e6693b69cd5a80f94117169885b1ab14a",
+      "identical": true
+    },
+    {
+      "file": "certificates.jsonl",
+      "first_sha256": "7a64a79d62526eb5d39aad05a9d38f0711a0d92369aa0126189a916cb2b10b26",
+      "replay_sha256": "7a64a79d62526eb5d39aad05a9d38f0711a0d92369aa0126189a916cb2b10b26",
+      "identical": true
+    },
+    {
+      "file": "joint_decision_ledger.csv",
+      "first_sha256": "984965428edc8e8cd54deae444650bf603ed04c0745b06f2ce1d8ae7139314b6",
+      "replay_sha256": "984965428edc8e8cd54deae444650bf603ed04c0745b06f2ce1d8ae7139314b6",
+      "identical": true
+    },
+    {
+      "file": "joint_summary.csv",
+      "first_sha256": "adcc3681b8c07d02a469fdaca7830dcc8e7cd2b14c00fa443f74a6de48585d1d",
+      "replay_sha256": "adcc3681b8c07d02a469fdaca7830dcc8e7cd2b14c00fa443f74a6de48585d1d",
+      "identical": true
+    },
+    {
+      "file": "small_directional_oracle.csv",
+      "first_sha256": "10826de57b17de7b0cc1dfdbd51db814f935984de4574af8fe6cb7d2676a4eb0",
+      "replay_sha256": "10826de57b17de7b0cc1dfdbd51db814f935984de4574af8fe6cb7d2676a4eb0",
+      "identical": true
+    },
+    {
+      "file": "small_monotone_formulas.csv",
+      "first_sha256": "5bee26b6804d6637d0faf392fda8ca596d811483d5eace5c26e9006b8c8df45b",
+      "replay_sha256": "5bee26b6804d6637d0faf392fda8ca596d811483d5eace5c26e9006b8c8df45b",
+      "identical": true
+    },
+    {
+      "file": "source_receipts.csv",
+      "first_sha256": "19e2a6a035338853776cd8f8dbfd5f95aa30e95e22fca991dee26292372a6176",
+      "replay_sha256": "19e2a6a035338853776cd8f8dbfd5f95aa30e95e22fca991dee26292372a6176",
+      "identical": true
+    }
+  ],
+  "identical": 10,
+  "total": 10
+}

@@ -1,0 +1,12 @@
+{
+  "independent_lp_cases": 261,
+  "scalar_checks": 1305,
+  "joint_or_checks": 1044,
+  "unresolved": 0,
+  "joint_requests_requiring_exact_solver": 296,
+  "dual_branches_verified": 165,
+  "primal_branches_verified": 357,
+  "max_absolute_difference": 0,
+  "pass": true,
+  "scope": "synthetic software cross-check against SciPy HiGHS; not new experimental validation"
+}

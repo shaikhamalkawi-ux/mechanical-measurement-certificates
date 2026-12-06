@@ -1,0 +1,26 @@
+{
+  "excursion_identity_sequences": 3279,
+  "individual_directional_cases": 500,
+  "zero_drift_parity": 500,
+  "small_pairwise_LP_branches": 1103,
+  "small_max_margin_gap": 0.0,
+  "compact_LP_branches": 1752,
+  "small_monotone_formulas": 1800,
+  "small_formula_additional": 0,
+  "source_files": 40,
+  "masked": 960,
+  "controls": 160,
+  "joint_queries": 1823,
+  "proof_records": 2497,
+  "verified_proof_counts": {
+    "primal": 798,
+    "dual": 954,
+    "individual": 698,
+    "nominal": 47
+  },
+  "verified_decisions": 1823,
+  "unresolved": 0,
+  "archive_universal_reference_violations": 0,
+  "physical_calibration": false,
+  "independent_experiment": false
+}
