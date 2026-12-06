@@ -1,0 +1,26 @@
+name: Public dataset registry verification
+on:
+  push:
+    branches: ['research/public-dataset-license-check']
+    paths: ['research/registry_verification/**', '.github/workflows/public-dataset-registry.yml']
+permissions:
+  contents: read
+jobs:
+  public-metadata:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python research/registry_verification/verify_public_datasets.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: public-dataset-registry-receipts
+          path: registry_receipts/
+          retention-days: 14
+          if-no-files-found: error
