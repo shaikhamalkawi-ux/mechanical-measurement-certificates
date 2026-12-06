@@ -1,0 +1,40 @@
+name: Native OpenSees friction pilot
+on:
+  push:
+    branches: ['research/opensees-friction-pilot']
+    paths: ['research/opensees_friction_pilot/**', '.github/workflows/opensees-friction-pilot.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  native-opensees:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned native engine
+        shell: bash
+        run: |
+          mkdir -p outputs/run1 outputs/run2
+          python -m pip install openseespy==3.7.1.2 openseespylinux==3.7.1.2 2>&1 | tee outputs/INSTALL_LOG.txt
+      - name: Execute the frozen panel twice
+        shell: bash
+        run: |
+          python research/opensees_friction_pilot/run_native.py outputs/run1 2>&1 | tee outputs/RUN1_LOG.txt
+          python research/opensees_friction_pilot/run_native.py outputs/run2 2>&1 | tee outputs/RUN2_LOG.txt
+          python research/opensees_friction_pilot/verify_replay.py outputs/run1 outputs/run2 2>&1 | tee outputs/REPLAY_LOG.txt
+      - name: Save native outputs and provenance
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: opensees-friction-pilot-results
+          path: |
+            outputs/
+            research/opensees_friction_pilot/
+          if-no-files-found: error
+          retention-days: 14
