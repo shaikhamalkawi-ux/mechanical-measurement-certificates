@@ -1,0 +1,88 @@
+{
+  "status": "READBACK_PASS",
+  "artifact_sha256": "15e82d5e279caea1031c3f3071f6c4abb496cf17ab57634d551099164c875028",
+  "artifact_bytes": 1528454,
+  "zip_members": 72,
+  "identical_native_replay_files": 29,
+  "guided_protocol_sha256": "b81fd2722873cb3f52c00606e3144bd0b0d5abe99c11b58a44a9661cab6073e9",
+  "parent_protocol_sha256": "2718ab5483de4a980d15dd7717aa90d7d3e52066b16ad5ca4955af170450e487",
+  "sample_rows": 3393,
+  "admitted_cases": [
+    "mu0_f0p5",
+    "mu0_f2",
+    "mu0p2_f0p5",
+    "mu0p2_f2",
+    "mu0p5_f0p5",
+    "mu0p5_f2"
+  ],
+  "scenario_rows": 168,
+  "masked_rows": 144,
+  "sampled_force_law_max_N": 2.2648549702353193e-14,
+  "sampled_force_balance_max_N": 3.552713678800501e-15,
+  "exact_pairwise_scalar_checks": 1344,
+  "independent_numerical_primal_LP_TV_checks": 672,
+  "max_TV_LP_difference_normalized": 1.0658141036401503e-14,
+  "exact_work_interval_checks": 168,
+  "exact_work_endpoint_witnesses": 336,
+  "summary": {
+    "x_R": {
+      "masked_count": 144,
+      "box_median_pct": 99.44296530574573,
+      "drift_median_pct": 99.70159068814459,
+      "strict_improvements": 168
+    },
+    "x_T": {
+      "masked_count": 144,
+      "box_median_pct": 91.46496284492932,
+      "drift_median_pct": 91.76863856224135,
+      "strict_improvements": 168
+    },
+    "x_E": {
+      "masked_count": 144,
+      "box_median_pct": 99.3471127503641,
+      "drift_median_pct": 99.75984676808362,
+      "strict_improvements": 168
+    },
+    "x_decisions": {
+      "box": 148,
+      "drift": 152
+    },
+    "F_R": {
+      "masked_count": 144,
+      "box_median_pct": 95.76785222786154,
+      "drift_median_pct": 98.02941685559263,
+      "strict_improvements": 168
+    },
+    "F_T": {
+      "masked_count": 144,
+      "box_median_pct": 75.82552588694452,
+      "drift_median_pct": 87.53695843636146,
+      "strict_improvements": 168
+    },
+    "F_E": {
+      "masked_count": 144,
+      "box_median_pct": 96.39762173220178,
+      "drift_median_pct": 98.59604889919152,
+      "strict_improvements": 168
+    },
+    "F_decisions": {
+      "box": 84,
+      "drift": 84
+    },
+    "work_sign": {
+      "all": {
+        "rows": 168,
+        "certified": 20
+      },
+      "masked": {
+        "rows": 144,
+        "certified": 0
+      },
+      "unmasked": {
+        "rows": 24,
+        "certified": 20
+      }
+    }
+  },
+  "scope": "Independent saved-output readback; no native-engine rerun locally; LP comparisons are numerical, not new exact dual proofs. Hypothetical data only."
+}

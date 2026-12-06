@@ -1,0 +1,7 @@
+{
+  "common_results_files": 27,
+  "byte_identical": 27,
+  "changed": [],
+  "unchanged_frozen_sources": 3,
+  "scope": "Output encoding fix only; no numerical change."
+}

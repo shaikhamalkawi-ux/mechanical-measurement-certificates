@@ -1,0 +1,208 @@
+{
+  "admitted_cases": [
+    "mu0_f0p5",
+    "mu0_f2",
+    "mu0p2_f0p5",
+    "mu0p2_f2",
+    "mu0p5_f0p5",
+    "mu0p5_f2"
+  ],
+  "controls_pass": true,
+  "dp_enumeration_checks": 80,
+  "engine": "MuJoCo",
+  "exact_motion_nesting_checks": 1008,
+  "exact_work_containment_checks": 168,
+  "grid_checks": [
+    {
+      "admitted": true,
+      "all_native_gates": true,
+      "analytic_fine_x_over_A": 0.0001486564062869091,
+      "analytic_pass": true,
+      "case": "mu0_f0p5",
+      "coarse_fine_F_over_kA": 0.00043136418957084866,
+      "coarse_fine_work_over_scale": 2.1624546931086107e-06,
+      "coarse_fine_x_over_A": 0.0004313641895708608,
+      "convergence_pass": true,
+      "frequency_Hz": 0.5,
+      "medium_fine_F_over_kA": 0.00014621909407988576,
+      "medium_fine_work_over_scale": 7.141703757092393e-07,
+      "medium_fine_x_over_A": 0.00014621909407990137,
+      "mu": 0,
+      "ode_fine_F_over_kA": 0.00014865640628696636,
+      "ode_fine_work_over_scale": 7.074573342457421e-07,
+      "ode_fine_x_over_A": 0.0001486564062865188,
+      "reference_pass": true
+    },
+    {
+      "admitted": true,
+      "all_native_gates": true,
+      "analytic_fine_x_over_A": 0.001143523162218385,
+      "analytic_pass": true,
+      "case": "mu0_f2",
+      "coarse_fine_F_over_kA": 0.0033382522296674377,
+      "coarse_fine_work_over_scale": 0.000480587263981871,
+      "coarse_fine_x_over_A": 0.003338252229667313,
+      "convergence_pass": true,
+      "frequency_Hz": 2,
+      "medium_fine_F_over_kA": 0.0011281245054375333,
+      "medium_fine_work_over_scale": 0.00016225191479818612,
+      "medium_fine_x_over_A": 0.00112812450543745,
+      "mu": 0,
+      "ode_fine_F_over_kA": 0.0011435231622248798,
+      "ode_fine_work_over_scale": 0.00016430269608576933,
+      "ode_fine_x_over_A": 0.001143523162224977,
+      "reference_pass": true
+    },
+    {
+      "admitted": true,
+      "all_native_gates": true,
+      "analytic_fine_x_over_A": null,
+      "analytic_pass": true,
+      "case": "mu0p2_f0p5",
+      "coarse_fine_F_over_kA": 0.0003623341794635193,
+      "coarse_fine_work_over_scale": 1.4418832273785608e-05,
+      "coarse_fine_x_over_A": 0.00036233417946354707,
+      "convergence_pass": true,
+      "frequency_Hz": 0.5,
+      "medium_fine_F_over_kA": 0.00012262353106340385,
+      "medium_fine_work_over_scale": 4.885293403723383e-06,
+      "medium_fine_x_over_A": 0.00012262353106346977,
+      "mu": 0.2,
+      "ode_fine_F_over_kA": 0.0001243711077865417,
+      "ode_fine_work_over_scale": 4.9317838079580385e-06,
+      "ode_fine_x_over_A": 0.00012437110778655905,
+      "reference_pass": true
+    },
+    {
+      "admitted": true,
+      "all_native_gates": true,
+      "analytic_fine_x_over_A": null,
+      "analytic_pass": true,
+      "case": "mu0p2_f2",
+      "coarse_fine_F_over_kA": 0.0008905530519656146,
+      "coarse_fine_work_over_scale": 7.209588986356134e-05,
+      "coarse_fine_x_over_A": 0.0008905530519656008,
+      "convergence_pass": true,
+      "frequency_Hz": 2,
+      "medium_fine_F_over_kA": 0.0002704849798500497,
+      "medium_fine_work_over_scale": 1.1201000997378141e-05,
+      "medium_fine_x_over_A": 0.00027048497985016073,
+      "mu": 0.2,
+      "ode_fine_F_over_kA": 0.00025725456413774883,
+      "ode_fine_work_over_scale": 7.015320085783372e-06,
+      "ode_fine_x_over_A": 0.0002572545641377731,
+      "reference_pass": true
+    },
+    {
+      "admitted": true,
+      "all_native_gates": true,
+      "analytic_fine_x_over_A": null,
+      "analytic_pass": true,
+      "case": "mu0p5_f0p5",
+      "coarse_fine_F_over_kA": 0.00025566606870741637,
+      "coarse_fine_work_over_scale": 3.1698335817345144e-05,
+      "coarse_fine_x_over_A": 0.00025566606870744066,
+      "convergence_pass": true,
+      "frequency_Hz": 0.5,
+      "medium_fine_F_over_kA": 8.736926112162813e-05,
+      "medium_fine_work_over_scale": 1.0688196378731002e-05,
+      "medium_fine_x_over_A": 8.73692611215969e-05,
+      "mu": 0.5,
+      "ode_fine_F_over_kA": 8.808946623550806e-05,
+      "ode_fine_work_over_scale": 1.0925321229070714e-05,
+      "ode_fine_x_over_A": 8.808946623545949e-05,
+      "reference_pass": true
+    },
+    {
+      "admitted": true,
+      "all_native_gates": true,
+      "analytic_fine_x_over_A": null,
+      "analytic_pass": true,
+      "case": "mu0p5_f2",
+      "coarse_fine_F_over_kA": 0.0027459286796958082,
+      "coarse_fine_work_over_scale": 0.0005130626626527468,
+      "coarse_fine_x_over_A": 0.002745928679695822,
+      "convergence_pass": true,
+      "frequency_Hz": 2,
+      "medium_fine_F_over_kA": 0.0008878779985497243,
+      "medium_fine_work_over_scale": 0.00016717142678618346,
+      "medium_fine_x_over_A": 0.0008878779985496688,
+      "mu": 0.5,
+      "ode_fine_F_over_kA": 0.00088525810220208,
+      "ode_fine_work_over_scale": 0.0001654990347600462,
+      "ode_fine_x_over_A": 0.0008852581022018857,
+      "reference_pass": true
+    }
+  ],
+  "grid_runs": 18,
+  "maximum_abs_native_work_energy_residual_J": 0.00260751332064052,
+  "maximum_force_balance_error_N": 4.440892098500626e-15,
+  "maximum_force_law_error_N": 4.884981308350689e-15,
+  "native_sampled_rows": 3393,
+  "native_states": 157518,
+  "physical_cases": 6,
+  "scenario_rows": 168,
+  "scope": "Numerical conformance and hypothetical data-availability diagnostic only. No measured/calibrated sensor error, real surface friction, safety, or improved decisions assumed.",
+  "status": "NATIVE_GUIDED_COMPLETE",
+  "summary": {
+    "F_E": {
+      "box_median_pct": 96.39762173220178,
+      "drift_median_pct": 98.59604889919152,
+      "masked_count": 144,
+      "strict_improvements": 168
+    },
+    "F_R": {
+      "box_median_pct": 95.76785222786154,
+      "drift_median_pct": 98.02941685559263,
+      "masked_count": 144,
+      "strict_improvements": 168
+    },
+    "F_T": {
+      "box_median_pct": 75.82552588694452,
+      "drift_median_pct": 87.53695843636146,
+      "masked_count": 144,
+      "strict_improvements": 168
+    },
+    "F_decisions": {
+      "box": 84,
+      "drift": 84
+    },
+    "work_sign": {
+      "all": {
+        "certified": 20,
+        "rows": 168
+      },
+      "masked": {
+        "certified": 0,
+        "rows": 144
+      },
+      "unmasked": {
+        "certified": 20,
+        "rows": 24
+      }
+    },
+    "x_E": {
+      "box_median_pct": 99.3471127503641,
+      "drift_median_pct": 99.75984676808362,
+      "masked_count": 144,
+      "strict_improvements": 168
+    },
+    "x_R": {
+      "box_median_pct": 99.44296530574573,
+      "drift_median_pct": 99.70159068814459,
+      "masked_count": 144,
+      "strict_improvements": 168
+    },
+    "x_T": {
+      "box_median_pct": 91.46496284492932,
+      "drift_median_pct": 91.76863856224135,
+      "masked_count": 144,
+      "strict_improvements": 168
+    },
+    "x_decisions": {
+      "box": 148,
+      "drift": 152
+    }
+  },
+  "version": "3.3.7"
+}
