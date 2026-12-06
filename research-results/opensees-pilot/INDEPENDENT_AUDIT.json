@@ -1,0 +1,100 @@
+{
+  "artifact_sha256": "d22af80795c5980d1d1b219e97ee20397be565f530b53abf4afd1fc385e9229e",
+  "artifact_members": 24,
+  "environment": {
+    "python": "3.12.16 (main, Oct 26 2026, 02:50:49) [GCC 13.3.0]",
+    "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
+    "opensees": "3.7.1",
+    "openseespy": "3.7.1.2",
+    "openseespylinux": "3.7.1.2"
+  },
+  "native_trace_rows": 5772,
+  "native_grid_runs": 12,
+  "oracle_max_abs_error_N": 1.0658141036401503e-14,
+  "shared_nodes_max_abs_error_N": 5.329070518200751e-15,
+  "coarse_fine_work": [
+    {
+      "case": "parallel_gross_slip",
+      "coarse_work_Nmm": "586827/16384",
+      "fine_work_Nmm": "1173841/32768",
+      "absolute_difference_Nmm": 0.005706787109375
+    },
+    {
+      "case": "parallel_subyield",
+      "coarse_work_Nmm": "0",
+      "fine_work_Nmm": "0",
+      "absolute_difference_Nmm": 0.0
+    },
+    {
+      "case": "parallel_variable_amplitude",
+      "coarse_work_Nmm": "2743699/81920",
+      "fine_work_Nmm": "548831/16384",
+      "absolute_difference_Nmm": 0.00556640625
+    },
+    {
+      "case": "single_gross_slip",
+      "coarse_work_Nmm": "188375/4096",
+      "fine_work_Nmm": "753635/16384",
+      "absolute_difference_Nmm": 0.00823974609375
+    },
+    {
+      "case": "single_subyield",
+      "coarse_work_Nmm": "0",
+      "fine_work_Nmm": "0",
+      "absolute_difference_Nmm": 0.0
+    },
+    {
+      "case": "single_variable_amplitude",
+      "coarse_work_Nmm": "81901/2048",
+      "fine_work_Nmm": "163833/4096",
+      "absolute_difference_Nmm": 0.007568359375
+    }
+  ],
+  "scenario_rows": 168,
+  "metric_nesting_checks": 504,
+  "work_interval_rechecks": 168,
+  "strict_improvements": {
+    "R": 168,
+    "T": 168,
+    "E": 168
+  },
+  "conjunctions": {
+    "box": 112,
+    "drift": 112
+  },
+  "per_case": {
+    "parallel_gross_slip": {
+      "scenarios": 28,
+      "box": 28,
+      "drift": 28
+    },
+    "parallel_subyield": {
+      "scenarios": 28,
+      "box": 0,
+      "drift": 0
+    },
+    "parallel_variable_amplitude": {
+      "scenarios": 28,
+      "box": 28,
+      "drift": 28
+    },
+    "single_gross_slip": {
+      "scenarios": 28,
+      "box": 28,
+      "drift": 28
+    },
+    "single_subyield": {
+      "scenarios": 28,
+      "box": 0,
+      "drift": 0
+    },
+    "single_variable_amplitude": {
+      "scenarios": 28,
+      "box": 28,
+      "drift": 28
+    }
+  },
+  "zero_width_work_rows": 0,
+  "identical_native_replay_files": 5,
+  "scope": "Native constitutive material test, not whole apparatus FEA, dynamic structural simulation or experimental calibration. Bounds conditional on hypothetical error budgets. Independent replay audit checks stored native traces, reference recurrence, full metrics, ledger nesting and exact force-box work; it does not independently optimize all sharp scalar lower bounds."
+}

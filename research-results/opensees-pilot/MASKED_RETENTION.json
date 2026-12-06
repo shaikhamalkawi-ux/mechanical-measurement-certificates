@@ -1,0 +1,18 @@
+{
+  "masked_scenarios": 144,
+  "six_dependent_synthetic_configurations": true,
+  "median_percent_of_complete_simulated_metric": {
+    "R": {
+      "box": 98.04296875,
+      "drift": 99.92559523809524
+    },
+    "T": {
+      "box": 85.37359775641025,
+      "drift": 91.12847222222223
+    },
+    "E": {
+      "box": 92.68663194444444,
+      "drift": 95.9765625
+    }
+  }
+}

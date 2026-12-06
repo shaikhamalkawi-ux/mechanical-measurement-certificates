@@ -1,0 +1,116 @@
+{
+  "analysis_grid": 64,
+  "claim": "Numerical constitutive verification and software demonstration only; no laboratory validation, safety permission, calibrated drift, empirical independence, or manuscript promotion.",
+  "decision": "Exact universal conjunction only; do not conflate with universal OR or universal falsehood.",
+  "engine": "OpenSeesPy",
+  "error_patterns": [
+    "ramp",
+    "tent"
+  ],
+  "fixed_illustrative_thresholds_N": {
+    "E": 10,
+    "R": 20,
+    "T": 80
+  },
+  "force_oracle_max_abs_tol_N": 1e-07,
+  "force_quantization_decimals": 9,
+  "gap_cases": [
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0.1",
+      "0.15"
+    ],
+    [
+      "0.1",
+      "0.5"
+    ],
+    [
+      "0.1",
+      "0.85"
+    ],
+    [
+      "0.3",
+      "0.15"
+    ],
+    [
+      "0.3",
+      "0.5"
+    ],
+    [
+      "0.3",
+      "0.85"
+    ]
+  ],
+  "grid_shared_nodes_tol_N": 1e-07,
+  "histories": {
+    "gross_slip": [
+      "0",
+      "0.5",
+      "-0.5",
+      "0.5",
+      "-0.5",
+      "0"
+    ],
+    "subyield": [
+      "0",
+      "0.05",
+      "-0.05",
+      "0.05",
+      "0"
+    ],
+    "variable_amplitude": [
+      "0",
+      "0.1",
+      "-0.3",
+      "0.6",
+      "-0.7",
+      "0.2",
+      "0"
+    ]
+  },
+  "input_scope": "Hypothetical bounded error on force only; displacement exact by construction; missing force interiors unrestricted for motion; missing force limited by assumed ideal-model capacity for work interval only. No fitted sensor parameters.",
+  "kernel_source_sha256": "90d1fc14334052ded88b62b5a61b5be57fe0f8dbb0f8820f2c040f600b6b4aaa",
+  "links": {
+    "parallel": [
+      [
+        40,
+        4
+      ],
+      [
+        35,
+        7
+      ],
+      [
+        25,
+        10
+      ]
+    ],
+    "single": [
+      [
+        100,
+        20
+      ]
+    ]
+  },
+  "model": "quasi-static imposed deformation; equivalent Jenkins spring-slider links; not spatial contact FEA or dynamic mass simulation",
+  "project": "56 H2A",
+  "q_N": [
+    "0.5",
+    "1"
+  ],
+  "source_archive_sha256": "2d6c2c88f3f644d56150d0315f890f3fbf06cdc6f20733d28eda52cc0714ad0f",
+  "status": "PROSPECTIVE_RESEARCH_ONLY",
+  "substeps_per_segment": [
+    64,
+    128
+  ],
+  "unit": {
+    "W": "N mm",
+    "force": "N",
+    "x": "mm"
+  },
+  "version": "3.7.1.2"
+}

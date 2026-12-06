@@ -1,0 +1,27 @@
+{
+  "status": "NATIVE_ENGINE_REPLAY_PASS",
+  "identical_output_files": [
+    "PROTOCOL.json",
+    "QA.json",
+    "native_solver_traces.csv",
+    "conditional_bounds.csv",
+    "solver_grid_audit.csv"
+  ],
+  "qa": {
+    "engine": "OPENSEES",
+    "physical_cases": 6,
+    "grid_runs": 12,
+    "scenario_rows": 168,
+    "individual_bound_nesting_checks": 504,
+    "work_containment_checks": 168,
+    "oracle_max_abs_error_N": 1.0658141036401503e-14,
+    "box_conjunctions": 112,
+    "drift_conjunctions": 112,
+    "scope": "Numerical constitutive verification and software demonstration only; no laboratory validation, safety permission, calibrated drift, empirical independence, or manuscript promotion.",
+    "strict_bound_improvements": {
+      "R": 168,
+      "T": 168,
+      "E": 168
+    }
+  }
+}
