@@ -1,10 +1,12 @@
 # Measurement Bounds Explorer
 
-Companion to **Sharp Mathematical Bounds for Incomplete and Uncertain Mechanical Measurements** (V96 Focused, author-review candidate). Browser edition 1.0.0.
+Companion to **Sharp Mathematical Bounds for Incomplete and Uncertain Mechanical Measurements** (V96 Focused, author-review candidate). Browser edition 1.1.0.
 
-**Public companion v1.0.0.** This repository is public. The standalone HTML can be downloaded and run locally; GitHub Pages is configured to publish from `main` / `docs`; the deployed URL must pass a live access check. This is a scoped computational companion to the author-review manuscript, not a published article or a claim of complete raw-source replication. No manuscript or original measurement files are included.
+**Public companion v1.1.0.** This repository is public. The standalone HTML can be downloaded and run locally; GitHub Pages is configured to publish from `main` / `docs`; the deployed URL must pass a live access check. This is a scoped computational companion to the author-review manuscript, not a published article or a claim of complete raw-source replication. No manuscript or original measurement files are included.
 
 ## Use the calculator
+
+**[Open the updated HTML application](https://shaikhamalkawi-ux.github.io/mechanical-measurement-certificates/).** No installation or account. Choose a task, try an example, edit/import the data, calculate and export. The new interface includes a small editable table (up to 50 rows), coverage and uncertainty sensitivity, exact extremal work paths, sign/zero attainability, affine identifiability illustrations, CSV witness/summary reports and print/PDF. Read [v1.1 release notes and executed tests](docs/APP_V1_1.md). The previous [v1.0 standalone edition](https://shaikhamalkawi-ux.github.io/mechanical-measurement-certificates/v1.0.0.html) is preserved byte-for-byte for the existing manuscript citation.
 
 Download [index.html](index.html) using GitHub's download control and open it in a modern browser. The [GitHub Pages calculator](https://shaikhamalkawi-ux.github.io/mechanical-measurement-certificates/) serves the same standalone HTML from `docs/index.html` after successful deployment.  The self-contained page requires no installation, account, external libraries or data transfer. Select an example or supply CSV data. Export an exact JSON report for review.
 
@@ -12,19 +14,21 @@ Download [index.html](index.html) using GitHub's download control and open it in
 - Work interval: exact conditional open/closed sampled integral over explicit independent displacement-force boxes. Provide all native indices, including bounds for missing values.
 - Identifiability: one complete exact channel, retained endpoints in both channels, and unrestricted missing interior values in the other channel. The coefficient test establishes whether the signed sampled integral is unique.
 
-The five CSV examples are synthetic. The default drift example gives R*=3, T*=4, E*=0, and establishes R≥3.5 OR T≥4.5 despite the individual lower bounds being below both thresholds. Switching OR to AND correctly rejects universality. This is not evidence of actual calibrated drift, physical energy dissipation or operational safety.
+The six CSV examples are synthetic. The simple closed friction-loop example has exact signed sampled work interval [-6,-2] N mm with feasible midpoint -4 N mm. The default drift example gives R*=3, T*=4, E*=0, and establishes R≥3.5 OR T≥4.5 despite the individual lower bounds being below both thresholds. Switching OR to AND correctly rejects universality. This is not evidence of actual calibrated drift, physical energy dissipation or operational safety.
 
 ## Source code and replay
 
-`core.js`, `ui.js`, and `ui.html.in` are the browser source. `index.html` is the assembled standalone page. Run `python build.py` to rebuild both the root and Pages copies. `reproduction/` provides five scoped code routes (V90, V91, S32, V96D, V96E; V90 is a partial replay preparation pending EPFL data-rights confirmation) with selected original numerical scripts, source registers and derived evidence. The replay READMEs give commands and requirements. Original provider measurements must be acquired separately; no original raw traces, apparatus photos, private Drive locators, author-review manuscript or restricted author correspondence are redistributed. The public stage is not a claim that all historical experiments can be reproduced from this package alone. `reference/PROVENANCE.json` identifies selected original members and their hashes. The staged source registers omit private locator fields; their content and corresponding public-stage manifests are separate from the locked original evidence.
+`core.js` (unchanged exact engine), `diagnostics.js`, `enhance.js`, `ui.js`, and `ui.html.in` are the browser source. `index.html` is the assembled standalone page. Run `python build.py` to rebuild both the root and Pages copies. `reproduction/` provides five scoped code routes (V90, V91, S32, V96D, V96E; V90 is a partial replay preparation pending EPFL data-rights confirmation) with selected original numerical scripts, source registers and derived evidence. The replay READMEs give commands and requirements. Original provider measurements must be acquired separately; no original raw traces, apparatus photos, private Drive locators, author-review manuscript or restricted author correspondence are redistributed. The public stage is not a claim that all historical experiments can be reproduced from this package alone. `reference/PROVENANCE.json` identifies selected original members and their hashes. The staged source registers omit private locator fields; their content and corresponding public-stage manifests are separate from the locked original evidence.
 
 ## Verification
 
 ```sh
 node tests/test_core.js
+node tests/test_diagnostics.js
 python -m pip install numpy scipy playwright
 python tests/test_independent_lp.py
 python tests/test_browser.py
+python tests/test_browser_v11.py
 python verify_manifest.py
 ```
 

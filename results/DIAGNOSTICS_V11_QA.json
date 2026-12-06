@@ -1,0 +1,11 @@
+{
+  "corner_cases": 200,
+  "witness_checks": 400,
+  "midpoint_checks": 200,
+  "sensitivity_cases": 250,
+  "sensitivity_metric_checks": 1250,
+  "affine_cases": 400,
+  "coverage_checks": 250,
+  "pass": true,
+  "scope": "Synthetic conformance tests; exact base engine unchanged."
+}

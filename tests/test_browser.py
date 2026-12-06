@@ -1,6 +1,6 @@
-import json, os
+import json, os, re
 from pathlib import Path
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright, expect
 P=Path(__file__).resolve().parent.parent
 
 def main():
@@ -20,7 +20,7 @@ def main():
         result=json.loads(Path(dl.value.path()).read_text());check('JSON certificate includes exact dual',result['decision']['branches'][0]['status']=='universal' and len(result['decision']['branches'][0]['dual_multipliers'])>0)
         page.locator('#op').select_option('and');check('Edited inputs invalidate report',page.locator('#exportMotion').is_disabled());page.locator('#calcMotion').click();check('AND not universal',page.locator('#mDecision').get_attribute('data-status')=='counterexample-exists')
         page.locator('#exGap').click();check('Gap example bounds',page.locator('#mMetrics strong').all_text_contents()==['4.8','9.4','3.8'])
-        page.locator('#motionFile').set_input_files(str(P/'examples'/'drift_counterexample.csv'));page.wait_for_function("document.getElementById('motionText').value.includes('3,6,0')");check('Local CSV imported',page.locator('#exportMotion').is_disabled())
+        page.locator('#motionFile').set_input_files(str(P/'examples'/'drift_counterexample.csv'));expect(page.locator('#motionText')).to_have_value(re.compile(r"3,6,0"));check('Local CSV imported',page.locator('#exportMotion').is_disabled())
         page.locator('#motionText').fill('sample,value,radius\n0,0,0\n1,,');page.locator('#calcMotion').click();check('Missing endpoint rejected',page.locator('#mDecision').get_attribute('data-status')=='error')
         page.locator('#exDrift').click();page.locator('[data-tab=work]').click();page.locator('#exWork').click();check('Open work bounds',page.locator('#wMetrics strong').all_text_contents()==['1','7','6']);page.locator('#workClosure').select_option('closed');page.locator('#calcWork').click();check('Closed work bounds',page.locator('#wMetrics strong').all_text_contents()==['-3','3','6'])
         with page.expect_download() as dl:page.locator('#exportWork').click()
