@@ -1,0 +1,39 @@
+{
+  "mode": "Chromium content rendering with HTTP/HTTPS blocked; direct file URI navigation is blocked by the host policy in this test environment",
+  "workbook_sheet_imports": {
+    "Motion": "PASS \u2014 identical result",
+    "Work": "PASS \u2014 identical result",
+    "Identifiability": "PASS \u2014 identical result",
+    "ForceWitness": "PASS \u2014 identical result",
+    "RecordedGrid": "PASS \u2014 identical result",
+    "Gain": "PASS \u2014 identical result",
+    "Thermal": "PASS \u2014 identical result"
+  },
+  "checks": {
+    "xlsx_download_byte_identity": "PASS",
+    "csv_and_excel_clipboard_round_trip": "PASS",
+    "drift_counterexample_and_majority": "PASS",
+    "P2_nonidentified_P4_closed": "PASS",
+    "force_witness_and_invalid_pairing": "PASS",
+    "V106_V101_diagnostic_examples": "PASS",
+    "V103_common_grid_example": "PASS",
+    "export_and_stale_result_guard": "PASS",
+    "finite_interval_oracle": {
+      "interval_cases": 1548,
+      "integer_completions": 11100,
+      "monotone_request_checks": 30960,
+      "status": "PASS"
+    },
+    "P4_corner_oracle": {
+      "cases": 200,
+      "status": "PASS"
+    },
+    "mobile_no_page_horizontal_overflow": "PASS",
+    "offline_network_and_browser_errors": "PASS"
+  },
+  "browser_errors": [],
+  "network_requests": [],
+  "html_sha256": "24977b074103872aaa52a00cf4bb9a4cec40944e4c00a3444515eb189f1acdfe",
+  "workbook_sha256": "f792104bfc2eb45d799376fecf8c9395c42c14bc825a14a5804c00a3d3d9a756",
+  "result": "PASS"
+}

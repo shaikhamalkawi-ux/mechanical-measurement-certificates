@@ -1,0 +1,16 @@
+{
+  "status": "OBSERVED_SAMPLE_WITNESS",
+  "authorization": "NONE \u2014 private research; not conformity or deployment approval",
+  "force_unit": "kN",
+  "native_order_and_units": "caller supplied, not independently verified",
+  "n": 4,
+  "gap_start": 1,
+  "gap_length": 2,
+  "witness_index": 0,
+  "witness_signed_force_exact": "-5/4",
+  "sampled_peak_lower_bound_exact": "5/4",
+  "threshold_exact": "6/5",
+  "threshold_reach": "REACHED_IN_VISIBLE_SAMPLES",
+  "complete_peak_value": "UNKNOWN",
+  "scope": "Recorded samples only; no upper bound, missing-sample reconstruction, continuous-time peak, physical load calibration, or conformity decision."
+}
