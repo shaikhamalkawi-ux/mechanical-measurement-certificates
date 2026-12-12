@@ -1,0 +1,35 @@
+{
+  "finite_tests": {
+    "verify_p3_p6.py": {
+      "status": "PASS",
+      "matches_archived": [
+        "Independent_Math_QA.json",
+        "P6_monotone_truth_tables.csv"
+      ]
+    },
+    "verify_p2_p4_p5.py": {
+      "status": "PASS",
+      "matches_archived": [
+        "Additional_Math_QA.json"
+      ]
+    },
+    "verify_ep3_math.py": {
+      "status": "PASS",
+      "matches_archived": [
+        "REFEREE_FINITE_MATH_QA.json"
+      ]
+    },
+    "test_witness.py": {
+      "status": "PASS",
+      "checks": 36750,
+      "invalid_input_guards": 8,
+      "synthetic_cli_matches_archived": true
+    }
+  },
+  "input_dependent_scripts": "SYNTAX_CHECK_ONLY; raw provider replay not run",
+  "private_archive_digests_verified": 7,
+  "raw_files_distributed": 0,
+  "manuscript_files_distributed": 0,
+  "unmodified_browser_engine": true,
+  "python_source_syntax_checked": 10
+}

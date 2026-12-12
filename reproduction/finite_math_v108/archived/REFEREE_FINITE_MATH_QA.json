@@ -1,0 +1,19 @@
+{
+  "P3_interval_cases": 11110,
+  "P3_integer_completions": 168420,
+  "P3_incorrect_minima": 0,
+  "P3_missing_joint_witness": 0,
+  "P4_exact_fraction_vertex_vs_DP_checks": 600,
+  "P4_mismatches": 0,
+  "P6_all_monotone_truth_tables": 20,
+  "P6_branch_count_distribution": {
+    "0": 2,
+    "1": 3,
+    "2": 5,
+    "3": 7,
+    "4": 2,
+    "5": 1
+  },
+  "P6_original_joint_example_exact_paths": 3,
+  "qualifier": "Finite exact arithmetic under enumerated rational/integer fixtures; not a universal proof or independent human referee."
+}

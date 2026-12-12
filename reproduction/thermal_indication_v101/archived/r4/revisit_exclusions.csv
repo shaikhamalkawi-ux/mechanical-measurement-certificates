@@ -1,0 +1,17 @@
+experiment,temp_target_C,tol_C,reason,n_pre,n_post,coldest_minute_median_C
+00,0,1,no qualifying pre/post cold-excursion visit,0,0,-14.015
+00,10,1,no qualifying pre/post cold-excursion visit,0,0,-14.015
+00,0,2,no qualifying pre/post cold-excursion visit,0,0,-14.015
+00,10,2,no qualifying pre/post cold-excursion visit,0,0,-14.015
+00,0,3,no qualifying pre/post cold-excursion visit,0,1,-14.015
+01,10,1,no qualifying pre/post cold-excursion visit,1,0,-10.78
+04,0,1,no qualifying pre/post cold-excursion visit,0,0,-3.435
+04,10,1,no qualifying pre/post cold-excursion visit,0,0,-3.435
+04,0,2,no qualifying pre/post cold-excursion visit,0,0,-3.435
+04,10,2,no qualifying pre/post cold-excursion visit,0,0,-3.435
+04,0,3,no qualifying pre/post cold-excursion visit,1,0,-3.435
+04,10,3,no qualifying pre/post cold-excursion visit,0,0,-3.435
+05,0,1,no qualifying pre/post cold-excursion visit,0,0,-12.8
+05,10,1,no qualifying pre/post cold-excursion visit,0,0,-12.8
+05,0,2,no qualifying pre/post cold-excursion visit,0,0,-12.8
+05,10,2,no qualifying pre/post cold-excursion visit,0,0,-12.8

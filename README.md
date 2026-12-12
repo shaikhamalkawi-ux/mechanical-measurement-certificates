@@ -1,6 +1,6 @@
 # Measurement Bounds Explorer
 
-Companion to **Sharp Mathematical Bounds for Incomplete and Uncertain Mechanical Measurements** (V96 Focused, author-review candidate). Browser edition 1.1.0.
+Companion to **Sharp Bounds for Sampled Motion and Force–Displacement Integrals with Missing Data and Bounded Errors** (V108, EP6 author-review candidate; the browser edition 1.1.0 and its earlier V96 companion materials remain unchanged).
 
 **Public companion v1.1.0.** This repository is public. The standalone HTML can be downloaded and run locally; GitHub Pages is configured to publish from `main` / `docs`; the deployed URL must pass a live access check. This is a scoped computational companion to the author-review manuscript, not a published article or a claim of complete raw-source replication. No manuscript or original measurement files are included.
 
@@ -41,3 +41,7 @@ The independent public repository now contains the application and reviewed publ
 ## Rights and scope
 
 Provider links and access instructions: `docs/DATA_SOURCES.md`. Obtain all datasets from their providers and respect their terms. The project lead requested public posting of the companion. Public visibility is not a blanket software license or a declaration of all-author approval. The Fantetti et al. source dataset is CC BY 4.0; derived tables retain that source attribution. EPFL data-specific frozen input and detailed output ledgers are withheld pending verification of the dataset's separate license, while the original V90 source code and aggregate QA remain available. See [release scope](reference/PUBLIC_RELEASE_SCOPE.md). `docs/MANUSCRIPT_LINKS_AND_SUPPLEMENT_PLAN.md` gives the conditional manuscript wording and migration plan.
+
+## December 2026 — V108 research companion synchronization
+
+The calculator and original five reproduction routes are preserved. Five additional public routes provide finite mathematical checks (P2–P6), the restored retained-force witness, the V101 thermal-indication audit, the V103 recorded-grid audit, and the V105/V106 valve-gain paired diagnostic. Read the [V108 research companion index](docs/RESEARCH_COMPANION_V108.md), [source-member provenance](reference/v108_public_sync/PROVENANCE.json), and [verification receipt](reference/v108_public_sync/QA.json). No author-review manuscript, raw provider measurements, private locators, or held detailed EPFL/ETH/Skrede evidence are included. Raw-data reproduction requires the exact provider inputs. EP6 is editorial only; no scientific results or browser algorithm changed.

@@ -1,0 +1,15 @@
+{
+  "checks": {
+    "raw_coordinate_rows": 386010,
+    "mat_sha": 8,
+    "paired_command_rows": 193005,
+    "exact_motion_values": 168,
+    "critical_endpoints": 448,
+    "decision_parity": 672,
+    "monotone_masks": 192
+  },
+  "masked_decisions": 576,
+  "full_decisions": 96,
+  "source_sha256": "5c86f86d73cda63b2adee65d9ed4a7a38a217bd3e7b372ae0c6a805718be3c47",
+  "scope": "Exact stored coordinates, two stipulated gains; paired post-outcome diagnostic, not calibrated uncertainty or independent devices."
+}

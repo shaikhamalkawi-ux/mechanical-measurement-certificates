@@ -1,0 +1,455 @@
+{
+  "parent_public_commit": "f2230066c5b153ce056bfc3eb3c77ca1f669ed91",
+  "scope": "Selected source-faithful public code, synthetic fixtures and eligible derived evidence only; no raw data or manuscript.",
+  "source_archive_sha256": {
+    "56H2A_V65_Decision_Recovery_Audit_RESEARCH_ONLY.zip": "8650e39bc72f56ffb6a3d7faf703663a09c30cb3615fd2c8d84f2c7ba4a40d27",
+    "56H2A_V101_Metrological_Premise_and_Publication_Integrity_AUTHOR_REVIEW_Package.zip": "eb66d1e30bb81a1141f87ee14db109e1977db990d50a7de9da9e9cbd917eb388",
+    "56H2A_V103_RecordedGrid_Identifiability_and_CrossSource_Evidence_AUTHOR_REVIEW_Package.zip": "5b2d8e7e7809c48fd8edce8432e1430b9b3aa114affa237944256f00067da911",
+    "56H2A_V106_ValveGainPremise_and_PairedControl_AUTHOR_REVIEW_Package.zip": "5bfff76daa2b7ec0187881de799bd88ab5cca083ff02d0c6b9cfdd365946f3aa",
+    "56H2A_V108_SecondReview_Priority_and_Witness_Closure_AUTHOR_REVIEW_Package.zip": "602412e030fe2a8fde47976a04cb3e77d4cf89e93e73a3dc77bda8f512e87ced",
+    "56H2A_V108_EP3_RefereePrecision_COMPLETE_AUTHOR_REVIEW.zip": "f327214d3554453ed8d31fa32d29badc1fb624000484242180c4b89088c78ca4",
+    "56H2A_V108_EP6_File5_EditorialAudit_COMPLETE_AUTHOR_REVIEW.zip": "6f2220651eefd64be41eaa5348b52ce6fb442c838a63ad7638c2d12ceb5d15fb"
+  },
+  "files": [
+    {
+      "path": "reproduction/finite_math_v108/verify_p3_p6.py",
+      "sha256": "07172766529486a63f468707fdbae0633732522ad72d271b641bb572accee2ef",
+      "bytes": 3935,
+      "source": "56H2A_V108_SecondReview_Priority_and_Witness_Closure_AUTHOR_REVIEW_Package.zip!audit/independent_audit.py",
+      "original_sha256": "b095cfe94ddd508476f429434803b794426dc60f52517540234bfd43501ffe39",
+      "adaptation": "Extract unchanged synthetic enumeration; remove private archive verification and empirical ledger blocks; portable --out"
+    },
+    {
+      "path": "reproduction/finite_math_v108/verify_p2_p4_p5.py",
+      "sha256": "f5d2b0d6c7034526470585e7bedf68a966e5bed6946bc0caace6e5d3248eca0e",
+      "bytes": 4320,
+      "source": "56H2A_V108_SecondReview_Priority_and_Witness_Closure_AUTHOR_REVIEW_Package.zip!audit/check_more_math.py",
+      "original_sha256": "6f6ddafea80d64971a833cf70d0fbc6dc3a2947cffa3fb0c41d9963aeb7f17b2",
+      "adaptation": "Output path parameter only; numerical algorithms and random seed unchanged"
+    },
+    {
+      "path": "reproduction/finite_math_v108/verify_ep3_math.py",
+      "sha256": "563e12682e51278a8760ecca51bc4bc020f34839c5e1bebc7bfde924e68bfb60",
+      "bytes": 4729,
+      "source": "56H2A_V108_EP3_RefereePrecision_COMPLETE_AUTHOR_REVIEW.zip!verify_referee_math.py",
+      "original_sha256": "d34f05b0bb9ac75ba42679ea682570c06bc67096c6edb3f14442c129f0c11c27",
+      "adaptation": "Output directory parameter only; fixed enumeration/seed/metrics unchanged"
+    },
+    {
+      "path": "reproduction/finite_math_v108/archived/Independent_Math_QA.json",
+      "sha256": "c5b6d4bda603e07eee61e5d294458e159975f6c5b53f4fd9a0eb7153f4a3d1c5",
+      "bytes": 399,
+      "source": "56H2A_V108_SecondReview_Priority_and_Witness_Closure_AUTHOR_REVIEW_Package.zip!audit/Independent_QA.json",
+      "original_sha256": "301c2ebee9baeba97b57466ae38035504dab4f6de473b271722748b372cffa2a",
+      "adaptation": "Only synthetic QA fields retained; no private archive names or empirical results"
+    },
+    {
+      "path": "reproduction/finite_math_v108/archived/P6_monotone_truth_tables.csv",
+      "sha256": "ae2cb1522526e66624886de0a7af5048f07d7b6f5dafb03dfe01cd45e78b3d5a",
+      "bytes": 481,
+      "source": "56H2A_V108_SecondReview_Priority_and_Witness_Closure_AUTHOR_REVIEW_Package.zip!audit/P6_monotone_truth_tables.csv",
+      "original_sha256": "ae2cb1522526e66624886de0a7af5048f07d7b6f5dafb03dfe01cd45e78b3d5a",
+      "adaptation": "unchanged bytes"
+    },
+    {
+      "path": "reproduction/finite_math_v108/archived/Additional_Math_QA.json",
+      "sha256": "43ab76259981d898110e6a9bb6d9f591c052cdbb0ed01a2fdb622733a5ffc107",
+      "bytes": 338,
+      "source": "56H2A_V108_SecondReview_Priority_and_Witness_Closure_AUTHOR_REVIEW_Package.zip!audit/Additional_Math_QA.json",
+      "original_sha256": "43ab76259981d898110e6a9bb6d9f591c052cdbb0ed01a2fdb622733a5ffc107",
+      "adaptation": "unchanged bytes"
+    },
+    {
+      "path": "reproduction/finite_math_v108/archived/REFEREE_FINITE_MATH_QA.json",
+      "sha256": "bb924117ab1b5e3c05a5687c4c7fb79ac290135a73d52b8896cb0cb44f4fe5cc",
+      "bytes": 533,
+      "source": "56H2A_V108_EP3_RefereePrecision_COMPLETE_AUTHOR_REVIEW.zip!REFEREE_FINITE_MATH_QA.json",
+      "original_sha256": "bb924117ab1b5e3c05a5687c4c7fb79ac290135a73d52b8896cb0cb44f4fe5cc",
+      "adaptation": "unchanged bytes"
+    },
+    {
+      "path": "reproduction/finite_math_v108/requirements.txt",
+      "sha256": "1668a3152e33680d94637b13421c15e68bd97cd8701f7f555c691f5bc5c0b9f3",
+      "bytes": 27,
+      "source": "New public navigation/packaging",
+      "original_sha256": null,
+      "adaptation": "new public packaging"
+    },
+    {
+      "path": "reproduction/finite_math_v108/README.md",
+      "sha256": "9ed8f188dae0f6f6185805aa350222014a2850c6701e52d6c52fe769b66e1206",
+      "bytes": 1809,
+      "source": "New public navigation/packaging",
+      "original_sha256": null,
+      "adaptation": "new public packaging"
+    },
+    {
+      "path": "reproduction/retained_force_witness_v65/observed_witness.py",
+      "sha256": "20abdbe87d00e6b4f627bb13ed8175e5c76dabbbc380a36e484cde773e547a99",
+      "bytes": 3180,
+      "source": "56H2A_V65_Decision_Recovery_Audit_RESEARCH_ONLY.zip!observed_witness.py",
+      "original_sha256": "20abdbe87d00e6b4f627bb13ed8175e5c76dabbbc380a36e484cde773e547a99",
+      "adaptation": "unchanged bytes"
+    },
+    {
+      "path": "reproduction/retained_force_witness_v65/test_witness.py",
+      "sha256": "614ce7c38c9dc595cdc4e5a4353a1cd2770717fac2a36cd4c0c7ff4ead7329ee",
+      "bytes": 1591,
+      "source": "56H2A_V65_Decision_Recovery_Audit_RESEARCH_ONLY.zip!test_witness.py",
+      "original_sha256": "614ce7c38c9dc595cdc4e5a4353a1cd2770717fac2a36cd4c0c7ff4ead7329ee",
+      "adaptation": "unchanged bytes"
+    },
+    {
+      "path": "reproduction/retained_force_witness_v65/examples/synthetic_input.csv",
+      "sha256": "5cc910c2aac7c51735d32a0a9991c01e622d883b6fa668c544bb0852538c5322",
+      "bytes": 51,
+      "source": "56H2A_V65_Decision_Recovery_Audit_RESEARCH_ONLY.zip!examples/synthetic_input.csv",
+      "original_sha256": "5cc910c2aac7c51735d32a0a9991c01e622d883b6fa668c544bb0852538c5322",
+      "adaptation": "unchanged bytes"
+    },
+    {
+      "path": "reproduction/retained_force_witness_v65/examples/synthetic_report.json",
+      "sha256": "119972f78a5f16a93e0f858011910e07fd6f3cd0c8874179116a2f3c195d715b",
+      "bytes": 653,
+      "source": "56H2A_V65_Decision_Recovery_Audit_RESEARCH_ONLY.zip!examples/synthetic_report.json",
+      "original_sha256": "119972f78a5f16a93e0f858011910e07fd6f3cd0c8874179116a2f3c195d715b",
+      "adaptation": "unchanged bytes"
+    },
+    {
+      "path": "reproduction/retained_force_witness_v65/witness_QA.json",
+      "sha256": "171cba8f81f0378b6032a22341cb38ffc21f39eaf6da0470b0412c3ca04f33e5",
+      "bytes": 136,
+      "source": "56H2A_V65_Decision_Recovery_Audit_RESEARCH_ONLY.zip!witness_QA.json",
+      "original_sha256": "171cba8f81f0378b6032a22341cb38ffc21f39eaf6da0470b0412c3ca04f33e5",
+      "adaptation": "unchanged bytes"
+    },
+    {
+      "path": "reproduction/retained_force_witness_v65/README.md",
+      "sha256": "8c4f4c4bcc97d56a4d311076922c336c5579fa4ef5e9bb0ea19b42e1e22c86e8",
+      "bytes": 1237,
+      "source": "New public navigation/packaging",
+      "original_sha256": null,
+      "adaptation": "new public packaging"
+    },
+    {
+      "path": "reproduction/thermal_indication_v101/acquisition_ledger.json",
+      "sha256": "7900f97c08b0161b8c2b5aef88fc66ae6a7fa844d2b4cf8c0021e382becbd920",
+      "bytes": 3649,
+      "source": "56H2A_V101_Metrological_Premise_and_Publication_Integrity_AUTHOR_REVIEW_Package.zip!thermal_companion/56H2A_Metrology_R4_ThermalIndication_Stability_Audit.zip!acquisition_ledger.json",
+      "original_sha256": "8ef77b7f8dd7438b483a558b34504a255f0d5b969ffeeef56f5f9c11ced1d98d",
+      "adaptation": "Only nine admitted acquisition identity rows; private Drive IDs removed; provider identity/hash/bytes/status unchanged"
+    },
+    {
+      "path": "reproduction/thermal_indication_v101/audit_r4.py",
+      "sha256": "949547eb0b4901305ddcabc0b3e65c4c7fc5ebf84bf3637bbb5ce1e6439eff53",
+      "bytes": 7408,
+      "source": "56H2A_V101_Metrological_Premise_and_Publication_Integrity_AUTHOR_REVIEW_Package.zip!thermal_companion/56H2A_Metrology_R4_ThermalIndication_Stability_Audit.zip!audit_r4.py",
+      "original_sha256": "8807c94d9b9784b6ec62b8e3cc5fec822fd53e695e15cb12dbf77c116c056fc0",
+      "adaptation": "Portable explicit paths; omit private locator from identity output; numerical body unchanged"
+    },
+    {
+      "path": "reproduction/thermal_indication_v101/archived/source_identity.csv",
+      "sha256": "a138f2a7406bcaed445e2660ceb1c3ca84b9685ade76d9f905c6713e2463bba9",
+      "bytes": 1856,
+      "source": "56H2A_V101_Metrological_Premise_and_Publication_Integrity_AUTHOR_REVIEW_Package.zip!thermal_companion/56H2A_Metrology_R4_ThermalIndication_Stability_Audit.zip!source_identity.csv",
+      "original_sha256": "08ce368f36089fb2efd22cf00ab22823e26a67c894257c0bf162a1cfeb6d65f7",
+      "adaptation": "Private locator column removed; source hashes and all remaining values preserved"
+    },
+    {
+      "path": "reproduction/thermal_indication_v101/archived/r4/temperature_revisit_audit.csv",
+      "sha256": "5c3fdd2cc29931f81b2db7c718dea793c52af67aa842449e1c314364b7925bce",
+      "bytes": 17668,
+      "source": "56H2A_V101_Metrological_Premise_and_Publication_Integrity_AUTHOR_REVIEW_Package.zip!thermal_companion/56H2A_Metrology_R4_ThermalIndication_Stability_Audit.zip!temperature_revisit_audit.csv",
+      "original_sha256": "5c3fdd2cc29931f81b2db7c718dea793c52af67aa842449e1c314364b7925bce",
+      "adaptation": "unchanged bytes"
+    },
+    {
+      "path": "reproduction/thermal_indication_v101/archived/r4/revisit_summary.csv",
+      "sha256": "485f9b76eb9c1e1cb2f6a44c962280ff00417ad9f583e1bbb4ac432d5c6a5871",
+      "bytes": 341,
+      "source": "56H2A_V101_Metrological_Premise_and_Publication_Integrity_AUTHOR_REVIEW_Package.zip!thermal_companion/56H2A_Metrology_R4_ThermalIndication_Stability_Audit.zip!revisit_summary.csv",
+      "original_sha256": "485f9b76eb9c1e1cb2f6a44c962280ff00417ad9f583e1bbb4ac432d5c6a5871",
+      "adaptation": "unchanged bytes"
+    },
+    {
+      "path": "reproduction/thermal_indication_v101/archived/r4/revisit_exclusions.csv",
+      "sha256": "d69fd5b6eccfdd70090bef3400add2955a53cb01fed9c6a545dd4d8e88992ff4",
+      "bytes": 1076,
+      "source": "56H2A_V101_Metrological_Premise_and_Publication_Integrity_AUTHOR_REVIEW_Package.zip!thermal_companion/56H2A_Metrology_R4_ThermalIndication_Stability_Audit.zip!revisit_exclusions.csv",
+      "original_sha256": "d69fd5b6eccfdd70090bef3400add2955a53cb01fed9c6a545dd4d8e88992ff4",
+      "adaptation": "unchanged bytes"
+    },
+    {
+      "path": "reproduction/thermal_indication_v101/archived/r4/laser_file_summary.csv",
+      "sha256": "d851d1f70bc223eede51c7d1ea568ae4a16e25d10c4baee48b57e8c96d83e5d7",
+      "bytes": 746,
+      "source": "56H2A_V101_Metrological_Premise_and_Publication_Integrity_AUTHOR_REVIEW_Package.zip!thermal_companion/56H2A_Metrology_R4_ThermalIndication_Stability_Audit.zip!laser_file_summary.csv",
+      "original_sha256": "d851d1f70bc223eede51c7d1ea568ae4a16e25d10c4baee48b57e8c96d83e5d7",
+      "adaptation": "unchanged bytes"
+    },
+    {
+      "path": "reproduction/thermal_indication_v101/archived/r4/laser_channel_summary.csv",
+      "sha256": "4aa8cdc100406ff2d8f71e8f502721bdd7022a5a5b1d0cae35b8b97464b51b36",
+      "bytes": 2256,
+      "source": "56H2A_V101_Metrological_Premise_and_Publication_Integrity_AUTHOR_REVIEW_Package.zip!thermal_companion/56H2A_Metrology_R4_ThermalIndication_Stability_Audit.zip!laser_channel_summary.csv",
+      "original_sha256": "4aa8cdc100406ff2d8f71e8f502721bdd7022a5a5b1d0cae35b8b97464b51b36",
+      "adaptation": "unchanged bytes"
+    },
+    {
+      "path": "reproduction/thermal_indication_v101/archived/r4/summary.json",
+      "sha256": "e1665c972f340d24fac58d43f8eb3ec33914ad6a4eefdd64d09161ef363eaead",
+      "bytes": 1785,
+      "source": "56H2A_V101_Metrological_Premise_and_Publication_Integrity_AUTHOR_REVIEW_Package.zip!thermal_companion/56H2A_Metrology_R4_ThermalIndication_Stability_Audit.zip!summary.json",
+      "original_sha256": "e1665c972f340d24fac58d43f8eb3ec33914ad6a4eefdd64d09161ef363eaead",
+      "adaptation": "unchanged bytes"
+    },
+    {
+      "path": "reproduction/thermal_indication_v101/audit_r5.py",
+      "sha256": "0f76eaa665e6946ebc2ab5c2bc4c0d218e6b3324a62c5226ec6dd65b4b6ac0f3",
+      "bytes": 6793,
+      "source": "56H2A_V101_Metrological_Premise_and_Publication_Integrity_AUTHOR_REVIEW_Package.zip!thermal_companion/56H2A_Metrology_R5_NominalExpansionAndAllowanceAudit.zip!audit_r5.py",
+      "original_sha256": "058dbdb5a24c388ef27a749b1764c8e888e02d7f9d97d8b844acda514c76fcd8",
+      "adaptation": "Replace private R4 ZIP dependency with two locked public CSV input files; record new input digests; no change to the nominal correction, fixed windows, masks, or thresholds"
+    },
+    {
+      "path": "reproduction/thermal_indication_v101/archived/r5/summary.csv",
+      "sha256": "74746669babd5bee58cb2c03af1f0ebdcc498921149b48b34ab59b6e1d121edb",
+      "bytes": 2042,
+      "source": "56H2A_V101_Metrological_Premise_and_Publication_Integrity_AUTHOR_REVIEW_Package.zip!thermal_companion/56H2A_Metrology_R5_NominalExpansionAndAllowanceAudit.zip!summary.csv",
+      "original_sha256": "74746669babd5bee58cb2c03af1f0ebdcc498921149b48b34ab59b6e1d121edb",
+      "adaptation": "unchanged bytes"
+    },
+    {
+      "path": "reproduction/thermal_indication_v101/archived/r5/allowance_sweep.csv",
+      "sha256": "5064851d654f62e9bc893e918c36ecbfa7dfd22abbd1db40175ea595cc961e95",
+      "bytes": 6205,
+      "source": "56H2A_V101_Metrological_Premise_and_Publication_Integrity_AUTHOR_REVIEW_Package.zip!thermal_companion/56H2A_Metrology_R5_NominalExpansionAndAllowanceAudit.zip!allowance_sweep.csv",
+      "original_sha256": "5064851d654f62e9bc893e918c36ecbfa7dfd22abbd1db40175ea595cc961e95",
+      "adaptation": "unchanged bytes"
+    },
+    {
+      "path": "reproduction/thermal_indication_v101/archived/r5/fixed_window_sensitivity.csv",
+      "sha256": "8df74a5cdaacb13f9c160fa46de99f25a4314f5d03fd16c73a9df9cff3b44cbf",
+      "bytes": 58241,
+      "source": "56H2A_V101_Metrological_Premise_and_Publication_Integrity_AUTHOR_REVIEW_Package.zip!thermal_companion/56H2A_Metrology_R5_NominalExpansionAndAllowanceAudit.zip!fixed_window_sensitivity.csv",
+      "original_sha256": "8df74a5cdaacb13f9c160fa46de99f25a4314f5d03fd16c73a9df9cff3b44cbf",
+      "adaptation": "unchanged bytes"
+    },
+    {
+      "path": "reproduction/thermal_indication_v101/archived/r5/qa.json",
+      "sha256": "a78735808e264a7de27d209e7049c9407eeabab496d97c035ca841f8d6e90b09",
+      "bytes": 443,
+      "source": "56H2A_V101_Metrological_Premise_and_Publication_Integrity_AUTHOR_REVIEW_Package.zip!thermal_companion/56H2A_Metrology_R5_NominalExpansionAndAllowanceAudit.zip!qa.json",
+      "original_sha256": "a78735808e264a7de27d209e7049c9407eeabab496d97c035ca841f8d6e90b09",
+      "adaptation": "unchanged bytes"
+    },
+    {
+      "path": "reproduction/thermal_indication_v101/archived/r5/replay_qa.json",
+      "sha256": "dea01efc9ac0f40d591279d16a5c3a66409fa9e588c88ab83c3d7adca2259a36",
+      "bytes": 964,
+      "source": "56H2A_V101_Metrological_Premise_and_Publication_Integrity_AUTHOR_REVIEW_Package.zip!thermal_companion/56H2A_Metrology_R5_NominalExpansionAndAllowanceAudit.zip!replay_qa.json",
+      "original_sha256": "dea01efc9ac0f40d591279d16a5c3a66409fa9e588c88ab83c3d7adca2259a36",
+      "adaptation": "unchanged bytes"
+    },
+    {
+      "path": "reproduction/thermal_indication_v101/requirements.txt",
+      "sha256": "6979eeaed30ec7f45ff725f33240136e49c396fdf8a5ef12964fb2960c8a5d1e",
+      "bytes": 27,
+      "source": "New public navigation/packaging",
+      "original_sha256": null,
+      "adaptation": "new public packaging"
+    },
+    {
+      "path": "reproduction/thermal_indication_v101/README.md",
+      "sha256": "a4cdffdeb9295c5283ef1ba97094290ef229660a80cd6dbcda7bd1680eb65fbc",
+      "bytes": 2183,
+      "source": "New public navigation/packaging",
+      "original_sha256": null,
+      "adaptation": "new public packaging"
+    },
+    {
+      "path": "reproduction/recorded_grid_v103/PROTOCOL.md",
+      "sha256": "5181323fdb73337d1adb1a04aa846fcf19419bc24c927032a5a0b10f50a83dea",
+      "bytes": 3568,
+      "source": "56H2A_V103_RecordedGrid_Identifiability_and_CrossSource_Evidence_AUTHOR_REVIEW_Package.zip!evidence/56H2A_V102_Cross56_DaRUS_RecordedGrid_Identifiability_PRIVATE.zip!PROTOCOL.md",
+      "original_sha256": "9f8ed74eb4716fae0dc59e2f7ba07236f3ef28b784ef7b815f26fb499a421f02",
+      "adaptation": "Heading and release administrative wording only; frozen scientific protocol unchanged"
+    },
+    {
+      "path": "reproduction/recorded_grid_v103/run_darus.py",
+      "sha256": "a669805015373ec11ac1591d0ad7f1064d3386b53d5ee0117ed57d35c013df3b",
+      "bytes": 11156,
+      "source": "56H2A_V103_RecordedGrid_Identifiability_and_CrossSource_Evidence_AUTHOR_REVIEW_Package.zip!evidence/56H2A_V102_Cross56_DaRUS_RecordedGrid_Identifiability_PRIVATE.zip!run_darus.py",
+      "original_sha256": "a0766e91debdd5f64f75174db88c3ec5cbe90d6c0b878b922f8ce136a6378db9",
+      "adaptation": "Replace only protocol SHA guard with public protocol SHA; all source data and numeric checks unchanged"
+    },
+    {
+      "path": "reproduction/recorded_grid_v103/source_grid_lock.csv",
+      "sha256": "bfc48a447775b0658200edb34f264e576bd249260d84413874f6b74119d1a363",
+      "bytes": 6521,
+      "source": "56H2A_V103_RecordedGrid_Identifiability_and_CrossSource_Evidence_AUTHOR_REVIEW_Package.zip!evidence/56H2A_V102_Cross56_DaRUS_RecordedGrid_Identifiability_PRIVATE.zip!source_grid_lock.csv",
+      "original_sha256": "bfc48a447775b0658200edb34f264e576bd249260d84413874f6b74119d1a363",
+      "adaptation": "unchanged bytes"
+    },
+    {
+      "path": "reproduction/recorded_grid_v103/REPLAY_QA.json",
+      "sha256": "78be534eadebed3c49a1e744f21443ff1ebbe4269ba8428e072ba3b364c09734",
+      "bytes": 1010,
+      "source": "56H2A_V103_RecordedGrid_Identifiability_and_CrossSource_Evidence_AUTHOR_REVIEW_Package.zip!evidence/56H2A_V102_Cross56_DaRUS_RecordedGrid_Identifiability_PRIVATE.zip!REPLAY_QA.json",
+      "original_sha256": "78be534eadebed3c49a1e744f21443ff1ebbe4269ba8428e072ba3b364c09734",
+      "adaptation": "unchanged bytes"
+    },
+    {
+      "path": "reproduction/recorded_grid_v103/archived/dense_integral_identifiability.csv",
+      "sha256": "3a27ac41a5c5775ab9a2fb54d84b23e1c5e24ec31f078b6aee757bd0eb7b4596",
+      "bytes": 6147,
+      "source": "56H2A_V103_RecordedGrid_Identifiability_and_CrossSource_Evidence_AUTHOR_REVIEW_Package.zip!evidence/56H2A_V102_Cross56_DaRUS_RecordedGrid_Identifiability_PRIVATE.zip!results/dense_integral_identifiability.csv",
+      "original_sha256": "3a27ac41a5c5775ab9a2fb54d84b23e1c5e24ec31f078b6aee757bd0eb7b4596",
+      "adaptation": "unchanged bytes"
+    },
+    {
+      "path": "reproduction/recorded_grid_v103/archived/interval_commit.csv",
+      "sha256": "0e79cbb91043bc04358d8147cba8a8de47d370ea36c23b98dff046989d8beef9",
+      "bytes": 134510,
+      "source": "56H2A_V103_RecordedGrid_Identifiability_and_CrossSource_Evidence_AUTHOR_REVIEW_Package.zip!evidence/56H2A_V102_Cross56_DaRUS_RecordedGrid_Identifiability_PRIVATE.zip!results/interval_commit.csv",
+      "original_sha256": "0e79cbb91043bc04358d8147cba8a8de47d370ea36c23b98dff046989d8beef9",
+      "adaptation": "unchanged bytes"
+    },
+    {
+      "path": "reproduction/recorded_grid_v103/archived/interval_graded.csv",
+      "sha256": "9d3722061bb95dfc86bec97fa9b4f46b37d21703a74843a0f1d559a8f78b17a5",
+      "bytes": 167519,
+      "source": "56H2A_V103_RecordedGrid_Identifiability_and_CrossSource_Evidence_AUTHOR_REVIEW_Package.zip!evidence/56H2A_V102_Cross56_DaRUS_RecordedGrid_Identifiability_PRIVATE.zip!results/interval_graded.csv",
+      "original_sha256": "9d3722061bb95dfc86bec97fa9b4f46b37d21703a74843a0f1d559a8f78b17a5",
+      "adaptation": "unchanged bytes"
+    },
+    {
+      "path": "reproduction/recorded_grid_v103/archived/motion.csv",
+      "sha256": "43a9d6eabaa22374f292304275300f059055da947ed779ae308e3a5d3857fdd9",
+      "bytes": 7112,
+      "source": "56H2A_V103_RecordedGrid_Identifiability_and_CrossSource_Evidence_AUTHOR_REVIEW_Package.zip!evidence/56H2A_V102_Cross56_DaRUS_RecordedGrid_Identifiability_PRIVATE.zip!results/motion.csv",
+      "original_sha256": "43a9d6eabaa22374f292304275300f059055da947ed779ae308e3a5d3857fdd9",
+      "adaptation": "unchanged bytes"
+    },
+    {
+      "path": "reproduction/recorded_grid_v103/archived/source_receipts.csv",
+      "sha256": "7ba9317f502a16da634d5bfc9f353a1f0d79039d349a79f358ce085a6eee6316",
+      "bytes": 5219,
+      "source": "56H2A_V103_RecordedGrid_Identifiability_and_CrossSource_Evidence_AUTHOR_REVIEW_Package.zip!evidence/56H2A_V102_Cross56_DaRUS_RecordedGrid_Identifiability_PRIVATE.zip!results/source_receipts.csv",
+      "original_sha256": "7ba9317f502a16da634d5bfc9f353a1f0d79039d349a79f358ce085a6eee6316",
+      "adaptation": "unchanged bytes"
+    },
+    {
+      "path": "reproduction/recorded_grid_v103/archived/summary.json",
+      "sha256": "5add06337e6d68c8ad73b6a6ac5ba5dc74c5c0b4fc0101b288def7a2d80d48f3",
+      "bytes": 1918,
+      "source": "56H2A_V103_RecordedGrid_Identifiability_and_CrossSource_Evidence_AUTHOR_REVIEW_Package.zip!evidence/56H2A_V102_Cross56_DaRUS_RecordedGrid_Identifiability_PRIVATE.zip!results/summary.json",
+      "original_sha256": "5add06337e6d68c8ad73b6a6ac5ba5dc74c5c0b4fc0101b288def7a2d80d48f3",
+      "adaptation": "unchanged bytes"
+    },
+    {
+      "path": "reproduction/recorded_grid_v103/requirements.txt",
+      "sha256": "75058bc63e63407812f2789881125749d7877117c476ac4556711d48aadced1f",
+      "bytes": 18,
+      "source": "New public navigation/packaging",
+      "original_sha256": null,
+      "adaptation": "new public packaging"
+    },
+    {
+      "path": "reproduction/recorded_grid_v103/README.md",
+      "sha256": "90a7eb49f553ce34c840fac1f61c7e7918ceec356a695ba758b7139d63379ade",
+      "bytes": 1541,
+      "source": "New public navigation/packaging",
+      "original_sha256": null,
+      "adaptation": "new public packaging"
+    },
+    {
+      "path": "reproduction/valve_gain_v106/run_audit.py",
+      "sha256": "c18e8dc3c0fe1541dd0589b6c4e419899c7fc04c7588224724ca045e501dc59e",
+      "bytes": 12819,
+      "source": "56H2A_V106_ValveGainPremise_and_PairedControl_AUTHOR_REVIEW_Package.zip!evidence/56H2A_V105_Cross56_MarquesV1_GainSensitivity_PRIVATE.zip!run_audit.py",
+      "original_sha256": "c18e8dc3c0fe1541dd0589b6c4e419899c7fc04c7588224724ca045e501dc59e",
+      "adaptation": "unchanged bytes"
+    },
+    {
+      "path": "reproduction/valve_gain_v106/environment.json",
+      "sha256": "dbbe408be39ee156347be6abda36f90136420d89efa3d3f43fde7b0a3cc985af",
+      "bytes": 213,
+      "source": "56H2A_V106_ValveGainPremise_and_PairedControl_AUTHOR_REVIEW_Package.zip!evidence/56H2A_V105_Cross56_MarquesV1_GainSensitivity_PRIVATE.zip!environment.json",
+      "original_sha256": "dbbe408be39ee156347be6abda36f90136420d89efa3d3f43fde7b0a3cc985af",
+      "adaptation": "unchanged bytes"
+    },
+    {
+      "path": "reproduction/valve_gain_v106/archived/QA.json",
+      "sha256": "80bdf60dcac0f1655553f5827480cc95bdea76b92230b9aee396cb92330ff8ff",
+      "bytes": 839,
+      "source": "56H2A_V106_ValveGainPremise_and_PairedControl_AUTHOR_REVIEW_Package.zip!evidence/56H2A_V105_Cross56_MarquesV1_GainSensitivity_PRIVATE.zip!results/QA.json",
+      "original_sha256": "80bdf60dcac0f1655553f5827480cc95bdea76b92230b9aee396cb92330ff8ff",
+      "adaptation": "unchanged bytes"
+    },
+    {
+      "path": "reproduction/valve_gain_v106/archived/summary_by_valve.csv",
+      "sha256": "c324f29b3a7c93405792b4109ee270c4c1c18edae01ea27f80c689b2e31da203",
+      "bytes": 903,
+      "source": "56H2A_V106_ValveGainPremise_and_PairedControl_AUTHOR_REVIEW_Package.zip!evidence/56H2A_V105_Cross56_MarquesV1_GainSensitivity_PRIVATE.zip!results/summary_by_valve.csv",
+      "original_sha256": "c324f29b3a7c93405792b4109ee270c4c1c18edae01ea27f80c689b2e31da203",
+      "adaptation": "unchanged bytes"
+    },
+    {
+      "path": "reproduction/valve_gain_v106/archived/v1_v4_overlap.csv",
+      "sha256": "fc8cd23140beb97a68dbdc573f5bb3a40536a2af2af7f56215699cf2e25ba3eb",
+      "bytes": 496,
+      "source": "56H2A_V106_ValveGainPremise_and_PairedControl_AUTHOR_REVIEW_Package.zip!evidence/56H2A_V105_Cross56_MarquesV1_GainSensitivity_PRIVATE.zip!results/v1_v4_overlap.csv",
+      "original_sha256": "fc8cd23140beb97a68dbdc573f5bb3a40536a2af2af7f56215699cf2e25ba3eb",
+      "adaptation": "unchanged bytes"
+    },
+    {
+      "path": "reproduction/valve_gain_v106/check_gain_transitions.py",
+      "sha256": "9b80321e797ce3c27904282aa486598e9feefe77925216ea30282f8878cff71f",
+      "bytes": 5534,
+      "source": "56H2A_V106_ValveGainPremise_and_PairedControl_AUTHOR_REVIEW_Package.zip!evidence/check_gain_transitions.py",
+      "original_sha256": "9b80321e797ce3c27904282aa486598e9feefe77925216ea30282f8878cff71f",
+      "adaptation": "unchanged bytes"
+    },
+    {
+      "path": "reproduction/valve_gain_v106/archived/paired_QA.json",
+      "sha256": "a67cfdf1f0f2c8aa9ecdebb37618f26518760f0c8e7910713118556849b5baba",
+      "bytes": 510,
+      "source": "56H2A_V106_ValveGainPremise_and_PairedControl_AUTHOR_REVIEW_Package.zip!evidence/paired_control_results/QA.json",
+      "original_sha256": "a67cfdf1f0f2c8aa9ecdebb37618f26518760f0c8e7910713118556849b5baba",
+      "adaptation": "unchanged bytes"
+    },
+    {
+      "path": "reproduction/valve_gain_v106/archived/paired_summary.csv",
+      "sha256": "3f307730a220dba096030f11c2160ba6f55a466523eafe671872cf9ec4d139f7",
+      "bytes": 278,
+      "source": "56H2A_V106_ValveGainPremise_and_PairedControl_AUTHOR_REVIEW_Package.zip!evidence/paired_control_results/paired_summary.csv",
+      "original_sha256": "3f307730a220dba096030f11c2160ba6f55a466523eafe671872cf9ec4d139f7",
+      "adaptation": "unchanged bytes"
+    },
+    {
+      "path": "reproduction/valve_gain_v106/requirements.txt",
+      "sha256": "1668a3152e33680d94637b13421c15e68bd97cd8701f7f555c691f5bc5c0b9f3",
+      "bytes": 27,
+      "source": "New public navigation/packaging",
+      "original_sha256": null,
+      "adaptation": "new public packaging"
+    },
+    {
+      "path": "reproduction/valve_gain_v106/README.md",
+      "sha256": "2061bcaaae9a266db9171f19edb6a21a399e6dcfa49cfea21e261892625d7384",
+      "bytes": 2121,
+      "source": "New public navigation/packaging",
+      "original_sha256": null,
+      "adaptation": "new public packaging"
+    },
+    {
+      "path": "docs/RESEARCH_COMPANION_V108.md",
+      "sha256": "df2282bbaa97aa8fa8461a298d77543adf198b74c7f5cb446e23fe1529d862b9",
+      "bytes": 3297,
+      "source": "New public navigation/packaging",
+      "original_sha256": null,
+      "adaptation": "new public packaging"
+    }
+  ]
+}

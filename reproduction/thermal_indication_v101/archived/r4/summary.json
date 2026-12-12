@@ -1,0 +1,52 @@
+{
+  "source_files_verified": 9,
+  "laser_files": 6,
+  "laser_rows": 827588,
+  "laser_sensor_readings": 4965528,
+  "missing_numeric_cells": 0,
+  "missing_seconds": 91,
+  "timestamp_gaps": 3,
+  "sensor_experiment_traces": 36,
+  "min_full_trace_span_um": 5.396000000001067,
+  "max_full_trace_span_um": 499.8900000000006,
+  "fbg_files": 3,
+  "revisit_summaries": [
+    {
+      "tol_C": 1,
+      "sensor_visit_pairs": 30,
+      "experiment_count": 3,
+      "unique_experiment_temperature_pairs": 5,
+      "frozen_center_fail": 26,
+      "common_center_fail": 25,
+      "median_abs_median_shift_um": 4.272499999999127,
+      "max_abs_median_shift_um": 33.30199999999968,
+      "median_abs_temp_difference_C": 0.08000000000000007,
+      "max_abs_temp_difference_C": 0.120000000000001
+    },
+    {
+      "tol_C": 2,
+      "sensor_visit_pairs": 36,
+      "experiment_count": 3,
+      "unique_experiment_temperature_pairs": 6,
+      "frozen_center_fail": 33,
+      "common_center_fail": 32,
+      "median_abs_median_shift_um": 5.501250000001164,
+      "max_abs_median_shift_um": 34.05749999999898,
+      "median_abs_temp_difference_C": 0.3000000000000005,
+      "max_abs_temp_difference_C": 0.41000000000000014
+    },
+    {
+      "tol_C": 3,
+      "sensor_visit_pairs": 54,
+      "experiment_count": 5,
+      "unique_experiment_temperature_pairs": 9,
+      "frozen_center_fail": 47,
+      "common_center_fail": 44,
+      "median_abs_median_shift_um": 4.39600000000064,
+      "max_abs_median_shift_um": 57.54899999999907,
+      "median_abs_temp_difference_C": 1.1549999999999994,
+      "max_abs_temp_difference_C": 1.3849999999999998
+    }
+  ],
+  "scientific_admission": "observed indication stability only; fixed true distance, simultaneous hard error bounds and operational calibration HOLD"
+}

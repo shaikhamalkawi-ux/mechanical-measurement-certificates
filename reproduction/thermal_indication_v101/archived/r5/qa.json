@@ -1,0 +1,9 @@
+{
+  "r4_sha256": "9ffcd797edd29ff64d8a01156361214710faf60996135a6de050f3f1417b84d0",
+  "raw_r4_rows_reproduced": 120,
+  "corrected_scenario_rows": 360,
+  "range_interval_oracle_checks": 3240,
+  "slack_boundary_checks": 663,
+  "source_files_verified": 6,
+  "scope": "retrospective indication stability only; no traceable actual-distance intervals or calibrated error budget; no future coverage; component-only correction is sensitivity only"
+}

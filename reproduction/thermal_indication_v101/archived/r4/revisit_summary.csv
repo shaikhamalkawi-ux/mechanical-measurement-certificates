@@ -1,0 +1,4 @@
+tol_C,sensor_visit_pairs,experiment_count,unique_experiment_temperature_pairs,frozen_center_fail,common_center_fail,median_abs_median_shift_um,max_abs_median_shift_um,median_abs_temp_difference_C,max_abs_temp_difference_C
+1,30,3,5,26,25,4.2725,33.302,0.08,0.12
+2,36,3,6,33,32,5.50125,34.0575,0.3,0.41
+3,54,5,9,47,44,4.396,57.549,1.155,1.385

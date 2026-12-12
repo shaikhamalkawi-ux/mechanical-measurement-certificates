@@ -1,0 +1,7 @@
+file,experiment,rows,n_sensor_columns,start,end,timestamp_missing_seconds,n_gaps,temp_min_C,temp_max_C,missing_cells
+00RawData_LTS_1m.csv,00,142770,6,2022-03-21 15:08:28,2022-03-23 06:47:57,0,0,-14.25,50.96,0
+01RawData_LTS_1m_SwitchedDistances.csv,01,135949,6,2022-04-01 13:23:16,2022-04-03 03:09:04,0,0,-11,49.35,0
+02RawData_LTS_1m_SwitchedDistances2.csv,02,136063,6,2022-04-04 10:16:55,2022-04-06 00:06:08,91,3,-10.59,49.97,0
+03RawData_LTS_1m_OnlySensor.csv,03,136082,6,2022-04-11 11:27:43,2022-04-13 01:15:44,0,0,-10.37,49.74,0
+04RawData_LTS_1m_OnlyMeasuringAmplifier.csv,04,134430,6,2022-04-13 09:47:54,2022-04-14 23:08:23,0,0,-3.66,56.6,0
+05RawData_LTS_1m_OnlyCable.csv,05,142294,6,2022-04-20 12:04:55,2022-04-22 03:36:28,0,0,-12.94,49.16,0

@@ -1,0 +1,18 @@
+{
+  "P3_integer_grid": {
+    "interval_sequences": 9330,
+    "integer_completions": 111110,
+    "all_joint_minima_match": true
+  },
+  "E_directional_identity_integer_sequences": 21844,
+  "P6": {
+    "monotone_truth_tables": 20,
+    "nonconstant": 18,
+    "assignment_checks": 144,
+    "maximum_clauses": 3,
+    "maximum_LP_branches": 5,
+    "maximum_branch_functions": [
+      "00010111"
+    ]
+  }
+}

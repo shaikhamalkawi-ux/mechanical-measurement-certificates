@@ -1,0 +1,9 @@
+{
+  "P2_exact_unit_perturbations": 1660,
+  "P4_exact_open_closed_checks": 256,
+  "P4_corner_path_count_per_variant": 57588,
+  "P5_cases": 160,
+  "P5_independent_LP_value_checks": 640,
+  "P5_max_abs_discrepancy": 0,
+  "scope": "Finite software QA: LP numerical oracle, not exact LP certificates or independent experimental observations."
+}

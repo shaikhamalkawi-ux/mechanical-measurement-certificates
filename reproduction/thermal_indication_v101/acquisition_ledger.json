@@ -1,0 +1,101 @@
+[
+  {
+    "source": "fbg_calibration",
+    "doi": "10.5281/zenodo.19915814",
+    "status": "ACQUIRED_SCIENTIFIC_HOLD",
+    "filename": "Force_calibration_perpendicular.zip",
+    "size": 912311,
+    "sha256": "09fd00a5e33d696e56d6500fa8353b3c38d6284ceb47b70e662874189fa9e0fe",
+    "provider_checksum": "MATCH",
+    "crc": "PASS",
+    "detail": "Reference uncertainty and file semantics not yet admitted"
+  },
+  {
+    "source": "fbg_calibration",
+    "doi": "10.5281/zenodo.19915814",
+    "status": "ACQUIRED_SCIENTIFIC_HOLD",
+    "filename": "Indentation_calibration_perpendicular.zip",
+    "size": 2012854,
+    "sha256": "a12fd6c1ef9e7c710420011e9558b0c6fdd67cd67e3e8d8c737d938d6d351f55",
+    "provider_checksum": "MATCH",
+    "crc": "PASS",
+    "detail": "Reference uncertainty and file semantics not yet admitted"
+  },
+  {
+    "source": "fbg_calibration",
+    "doi": "10.5281/zenodo.19915814",
+    "status": "ACQUIRED_SCIENTIFIC_HOLD",
+    "filename": "Force_Angle_DataTable.xlsx",
+    "size": 70924,
+    "sha256": "ff93046da0392cf0ddc3c277b9aeaccbd9f404111adc53c2062f5aefacc51a54",
+    "provider_checksum": "MATCH",
+    "crc": "NA",
+    "detail": "Reference uncertainty and file semantics not yet admitted"
+  },
+  {
+    "source": "laser_temperature",
+    "doi": "10.5281/zenodo.7178305",
+    "status": "ACQUIRED_SCIENTIFIC_HOLD",
+    "filename": "05RawData_LTS_1m_OnlyCable.csv",
+    "size": 12957253,
+    "sha256": "52474a0035882655ee6b31790f29a526b27f9105b430fa4d06351187a17a6b52",
+    "provider_checksum": "MATCH",
+    "crc": "NA",
+    "detail": "Reference uncertainty and file semantics not yet admitted"
+  },
+  {
+    "source": "laser_temperature",
+    "doi": "10.5281/zenodo.7178305",
+    "status": "ACQUIRED_SCIENTIFIC_HOLD",
+    "filename": "04RawData_LTS_1m_OnlyMeasuringAmplifier.csv",
+    "size": 12225709,
+    "sha256": "9b318eb4b1b98190f5e2489c53939e8a3efdd18916cb34b0eec5402fc9266016",
+    "provider_checksum": "MATCH",
+    "crc": "NA",
+    "detail": "Reference uncertainty and file semantics not yet admitted"
+  },
+  {
+    "source": "laser_temperature",
+    "doi": "10.5281/zenodo.7178305",
+    "status": "ACQUIRED_SCIENTIFIC_HOLD",
+    "filename": "01RawData_LTS_1m_SwitchedDistances.csv",
+    "size": 12377746,
+    "sha256": "15f7f8dd6288de4c25f7e3a510d385ce598ec80ce95bc18026a797fa726bc8d7",
+    "provider_checksum": "MATCH",
+    "crc": "NA",
+    "detail": "Reference uncertainty and file semantics not yet admitted"
+  },
+  {
+    "source": "laser_temperature",
+    "doi": "10.5281/zenodo.7178305",
+    "status": "ACQUIRED_SCIENTIFIC_HOLD",
+    "filename": "00RawData_LTS_1m.csv",
+    "size": 13006341,
+    "sha256": "2b9dcd6ff09c6d7c4046f1ad167a6fb30929d10dcb20059d96eeb2a1b1aff2bc",
+    "provider_checksum": "MATCH",
+    "crc": "NA",
+    "detail": "Reference uncertainty and file semantics not yet admitted"
+  },
+  {
+    "source": "laser_temperature",
+    "doi": "10.5281/zenodo.7178305",
+    "status": "ACQUIRED_SCIENTIFIC_HOLD",
+    "filename": "02RawData_LTS_1m_SwitchedDistances2.csv",
+    "size": 12386410,
+    "sha256": "5db2c6d65b2b6cb120689ee32e906281dcd908188c4ebfa7af81934e9ba02e76",
+    "provider_checksum": "MATCH",
+    "crc": "NA",
+    "detail": "Reference uncertainty and file semantics not yet admitted"
+  },
+  {
+    "source": "laser_temperature",
+    "doi": "10.5281/zenodo.7178305",
+    "status": "ACQUIRED_SCIENTIFIC_HOLD",
+    "filename": "03RawData_LTS_1m_OnlySensor.csv",
+    "size": 12380539,
+    "sha256": "cf4d2c6de732d25e0cbcacf823118e2c41eee8689dbcfaba42688a8b0244732d",
+    "provider_checksum": "MATCH",
+    "crc": "NA",
+    "detail": "Reference uncertainty and file semantics not yet admitted"
+  }
+]

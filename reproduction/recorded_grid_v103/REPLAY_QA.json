@@ -1,0 +1,13 @@
+{
+  "files": 6,
+  "identical": 6,
+  "sha256": {
+    "summary.json": "5add06337e6d68c8ad73b6a6ac5ba5dc74c5c0b4fc0101b288def7a2d80d48f3",
+    "dense_integral_identifiability.csv": "3a27ac41a5c5775ab9a2fb54d84b23e1c5e24ec31f078b6aee757bd0eb7b4596",
+    "interval_commit.csv": "0e79cbb91043bc04358d8147cba8a8de47d370ea36c23b98dff046989d8beef9",
+    "source_receipts.csv": "7ba9317f502a16da634d5bfc9f353a1f0d79039d349a79f358ce085a6eee6316",
+    "motion.csv": "43a9d6eabaa22374f292304275300f059055da947ed779ae308e3a5d3857fdd9",
+    "interval_graded.csv": "9d3722061bb95dfc86bec97fa9b4f46b37d21703a74843a0f1d559a8f78b17a5"
+  },
+  "execution_note": "Initial pass calculated premise flags in memory before writing the interval commitment ledger, without using them to construct any interval. Execution-only change deferred hidden-value premise grading until after all commitments were written. The corrected fresh replay produced all six files byte-identical; no protocol, masks, thresholds, bounds or data changed."
+}

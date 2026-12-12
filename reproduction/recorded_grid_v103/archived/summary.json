@@ -1,0 +1,73 @@
+{
+  "checks": {
+    "affine_crosscheck": 312,
+    "common_minimum_witness": 26,
+    "edge_relaxation": 468,
+    "exact_dyadic_coordinates": 1431577,
+    "excursion_independent": 78,
+    "nonidentifiability_witness": 26,
+    "reverse_dp": 468
+  },
+  "conditional_intervals": {
+    "displacement": {
+      "cases": 156,
+      "median_width_reduction_pct": 90.30921048520433,
+      "narrow": 0,
+      "narrow_and_premise": 0,
+      "premise_holds": 156,
+      "reference_inside": 156,
+      "zero_width": 0
+    },
+    "force": {
+      "cases": 156,
+      "median_width_reduction_pct": 0.0,
+      "narrow": 0,
+      "narrow_and_premise": 0,
+      "premise_holds": 124,
+      "reference_inside": 156,
+      "zero_width": 0
+    },
+    "paired": {
+      "cases": 156,
+      "median_width_reduction_pct": 65.73953686363706,
+      "narrow": 0,
+      "narrow_and_premise": 0,
+      "premise_holds": 124,
+      "reference_inside": 156,
+      "zero_width": 0
+    }
+  },
+  "dense_common_support_rows": 1145246,
+  "dense_identifiable_records": 0,
+  "files": 26,
+  "force_rows": 286331,
+  "missing_force_rows": 858915,
+  "motion": {
+    "E": {
+      "equal": 6,
+      "max_pct": 100.0,
+      "median_pct": 99.9400137842187,
+      "min_pct": 99.83017518772348,
+      "positive_denominator": 26
+    },
+    "R": {
+      "equal": 7,
+      "max_pct": 100.0,
+      "median_pct": 99.99997071970095,
+      "min_pct": 99.99991215662942,
+      "positive_denominator": 26
+    },
+    "T": {
+      "equal": 0,
+      "max_pct": 99.99477172559003,
+      "median_pct": 99.99430609812961,
+      "min_pct": 99.99352399069186,
+      "positive_denominator": 26
+    }
+  },
+  "nonzero_missing_coefficients": 851548,
+  "premise_satisfying_outside": 0,
+  "scope": "same 26 H4 records from one apparatus; recorded-grid comparison, not independent calibration or physical work; no manuscript change",
+  "table_rows": 1145315,
+  "terminal_rows_excluded": 69
+}

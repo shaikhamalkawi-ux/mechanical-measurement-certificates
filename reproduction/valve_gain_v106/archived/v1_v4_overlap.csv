@@ -1,0 +1,3 @@
+v4,v1,rows,v4_csv_sha256,max_abs_OP_wrong_unit,max_abs_P_Pa,max_abs_x_m,original_wrong_unit_gate,max_abs_OP_after_documented_10x,corrected_unit_gate
+ramps,rampas,142071,2026893d8c771e93cc0ef1381bedaadd063b828bfa20a52f3412c1e864ca1ec0,90.00000000000173,8.731149137020111e-11,4.999897718072077e-11,0,4.999733960175945e-11,1
+sinusoidal,vel_senoidal,138441,72e73d8adee8192399ae841c8ca2226a1d49b1a9ded38f69a5b1b0b14879ebdd,90.0,8.731149137020111e-11,4.999897718072077e-11,0,5.000444502911705e-11,1

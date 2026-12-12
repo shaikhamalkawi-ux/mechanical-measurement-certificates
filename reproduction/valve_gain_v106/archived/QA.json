@@ -1,0 +1,27 @@
+{
+  "archive_sha256": "5c86f86d73cda63b2adee65d9ed4a7a38a217bd3e7b372ae0c6a805718be3c47",
+  "archive_crc": "PASS",
+  "archive_members": 330,
+  "experimental_files": 22,
+  "total_channel_rows": 2465319,
+  "primary_records": 8,
+  "full_controls": 8,
+  "masked_records": 48,
+  "threshold_decisions": 672,
+  "overlap_status": "PASS_DOCUMENTED_UNIT_CROSSWALK",
+  "checks": {
+    "exact_binary64_coordinates": 386010,
+    "independent_metric_paths": 104,
+    "predecessor_repeat_completions": 48,
+    "scale_ratio_checks": 168,
+    "paired_command_rows": 193005,
+    "synthetic_metric_checks": 1092
+  },
+  "ma_saved_x_max_diff_m": 0.0,
+  "nominal_dt_values": [
+    0.005
+  ],
+  "all_records_finite": true,
+  "all_record_channels_aligned": true,
+  "scope": "Recorded LVDT and two stipulated gains only; no physical calibration, force or work."
+}
