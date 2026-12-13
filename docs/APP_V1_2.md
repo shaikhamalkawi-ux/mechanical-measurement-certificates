@@ -26,8 +26,12 @@ The last three diagnostic calculators are user-input demonstrations of selected 
 
 ## Build and verify
 
-`python build.py` or `python build_v12.py` regenerates both root and `docs/index.html` from `core.js`, `app_v12.html.in`, `app_v12.js.in`, the frozen workbook, JSON examples, and the published P6 truth table. The `core.js` bytes are unchanged from v1.1. `make_examples.py` is an optional workbook-authoring script (requires artifact_tool); rebuilding the HTML uses only Python's standard library and does not regenerate the workbook. To run the browser tests, install Playwright and Chromium, set `CHROMIUM_PATH` if needed, and run `python tests/test_app_v12.py`. The frozen result is `results/APP_V12_QA.json`.
+`python build.py` or `python build_v12.py` regenerates the root, `docs/index.html`, and named-alias HTML files from `core.js`, `app_v12.html.in`, `app_v12.js.in`, the frozen workbook, JSON examples, and the published P6 truth table. The `core.js` bytes are unchanged from v1.1. `make_examples.py` is an optional workbook-authoring script (requires artifact_tool); rebuilding the HTML uses only Python's standard library and does not regenerate the workbook. To run the browser tests, install Playwright and Chromium, set `CHROMIUM_PATH` if needed, and run `python tests/test_app_v12.py`. The frozen result is `results/APP_V12_QA.json`.
 
 QA: 7/7 example worksheet imports match built-in calculator outputs; XLSX download bytes match; CSV and Excel-cell paste work; exact finite tests cover 1,548 interval cases, 11,100 integer completions, 30,960 monotone-request evaluations and 200 open/closed integral-corner comparisons. Browser test context is offline; 0 external HTTP requests and 0 browser errors. Direct file navigation is blocked by the test host policy, so the exact HTML bytes were rendered through browser content loading instead. This is not a claim of field calibration, general mathematical priority, or unrestricted provider replay.
 
 Prior v1.1 HTML is archived byte-for-byte as `docs/v1.1.0.html`, and v1.0 remains `docs/v1.0.0.html`. Older source code and tests remain in the repository; browser tests for prior versions should be run against their pinned historical commits, not the new guided interface. The archived v1.1 application retains the prior advanced diagnostics and editable table workflow.
+
+## Display title update — 13 December 2026
+
+The browser tab and main heading now use the full manuscript title. Only these two markup regions changed; embedded JavaScript, CSS, examples and the workbook are byte-identical. The original browser test receipt remains historical. See `results/APP_TITLE_UPDATE_QA.json` for the exact comparison. The existing named URL is preserved.

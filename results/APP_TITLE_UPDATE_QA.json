@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-13",
+  "base_commit": "5e83cfbdf9e42b0d0653a5485017fd561d411e12",
+  "scope": "Title/header markup and build alias only; no new numerical tests or live Pages check",
+  "title": "Sharp Bounds for Sampled Motion and Force–Displacement Integrals with Missing Data and Bounded Errors",
+  "old_html_sha256": "24977b074103872aaa52a00cf4bb9a4cec40944e4c00a3444515eb189f1acdfe",
+  "new_html_sha256": "06bb6d55c4f21a9a38d20f0d68d3ea967de7432dc019da4cdf9273d33879cb10",
+  "all_three_html_copies_identical": true,
+  "embedded_scripts_unchanged": true,
+  "all_non_header_markup_unchanged": true,
+  "personal_name_in_application": false,
+  "historical_browser_qa_commit": "ace455acfc2772ac789511ef247d22f91c0b36e7",
+  "historical_browser_qa_unchanged": true
+}
