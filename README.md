@@ -1,8 +1,11 @@
 # Measurement Bounds Explorer
 
+[**Ghassan Malkawi — Mechanical Measurement Certificates**](docs/Ghassan_Malkawi.md)
+
+
 **Version 1.2.0 — guided standalone HTML, synchronized with V108 / EP6.**
 
-[Open the calculator online](https://shaikhamalkawi-ux.github.io/mechanical-measurement-certificates/) or download [index.html](index.html) and open it directly in a modern browser. No installation, account, external libraries or server required. The Pages URL serves the same HTML after deployment.
+[Ghassan Malkawi — open the calculator online](https://shaikhamalkawi-ux.github.io/mechanical-measurement-certificates/) or download [index.html](index.html) and open it directly in a modern browser. No installation, account, external libraries or server required. The Pages URL serves the same HTML after deployment.
 
 ## Start here
 
