@@ -1,0 +1,20 @@
+{
+  "input_sha256": "09fd00a5e33d696e56d6500fa8353b3c38d6284ceb47b70e662874189fa9e0fe",
+  "input_md5": "837286445ef7b64331e0b2c3f542673a",
+  "workbook_rows": 24,
+  "force_conversion_max_abs_error_N": 0.0,
+  "K0_N_per_mm": 0.4414499999999996,
+  "test_max_slope_N_per_mm": 0.5199300000000008,
+  "reference_N_mm": 0.54695655,
+  "masks": 27,
+  "data_lp_calls": 270,
+  "max_data_lp_discrepancy": 1.1102230246251565e-16,
+  "generated_records": 600,
+  "random_feasible_blocks": 1514,
+  "random_infeasible_blocks": 150,
+  "random_lp_calls": 3328,
+  "max_random_lp_discrepancy": 1.4210854715202004e-14,
+  "status": "PASS",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3"
+}

@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-16",
+  "source_sha256": "09fd00a5e33d696e56d6500fa8353b3c38d6284ceb47b70e662874189fa9e0fe",
+  "original_provider_MD5": "837286445ef7b64331e0b2c3f542673a",
+  "scope": "Fresh local replay from the retained byte-locked official provider archive, not a fresh network download; no physical validation.",
+  "replay_comparisons_pass": 9,
+  "replay_comparisons_total": 9,
+  "v109_lp_calls": 3598,
+  "nominal_lp_calls": 465,
+  "stored_decimal_sensitivity_lp_calls": 541,
+  "nominal_strict_visible_integral": 23,
+  "nominal_strict_integral_path": 14,
+  "nominal_both": 12,
+  "raw_provider_files_distributed": 0
+}

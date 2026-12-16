@@ -1,0 +1,38 @@
+{
+  "doi": "10.5281/zenodo.19915814",
+  "record_url": "https://zenodo.org/records/19915814",
+  "version": "v1",
+  "publication_date": "2026-04-30",
+  "title": "Datasets during force and indentation module calibration, Extracted peak values from spectral data on Shapes and Circles targets, angled data table",
+  "creators": [
+    "Georgios Violakis",
+    "Nikolaos Vardakis",
+    "Panagiotis Polygerinos"
+  ],
+  "license_id_from_preserved_provider_metadata": "cc-by-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "files": [
+    {
+      "filename": "Force_calibration_perpendicular.zip",
+      "size_bytes": 912311,
+      "md5": "837286445ef7b64331e0b2c3f542673a",
+      "sha256": "09fd00a5e33d696e56d6500fa8353b3c38d6284ceb47b70e662874189fa9e0fe",
+      "provider_download_url": "https://zenodo.org/api/records/19915814/files/Force_calibration_perpendicular.zip/content"
+    },
+    {
+      "filename": "Indentation_calibration_perpendicular.zip",
+      "size_bytes": 2012854,
+      "md5": "3033e938b6765fb61ec811152a59abee",
+      "sha256": "a12fd6c1ef9e7c710420011e9558b0c6fdd67cd67e3e8d8c737d938d6d351f55",
+      "provider_download_url": "https://zenodo.org/api/records/19915814/files/Indentation_calibration_perpendicular.zip/content"
+    },
+    {
+      "filename": "Force_Angle_DataTable.xlsx",
+      "size_bytes": 70924,
+      "md5": "e188669db90226349157bc16d31f322b",
+      "sha256": "ff93046da0392cf0ddc3c277b9aeaccbd9f404111adc53c2062f5aefacc51a54",
+      "provider_download_url": "https://zenodo.org/api/records/19915814/files/Force_Angle_DataTable.xlsx/content"
+    }
+  ],
+  "note": "Archived provider metadata acquired 2026-12-10; official public listing checked 2026-12-16. No provider files redistributed. Derived ledgers are computed from the nominal table and hypothetical missingness/caps; original measurements are unchanged."
+}

@@ -13,3 +13,11 @@ Named research-resource index for **Sharp Bounds for Sampled Motion and Force–
 - [Original data providers](https://github.com/shaikhamalkawi-ux/mechanical-measurement-certificates/blob/ace455acfc2772ac789511ef247d22f91c0b36e7/docs/DATA_SOURCES.md)
 
 The application performs conditional sampled-data calculations and synthetic or user-input diagnostics. The public materials are a selected reproducibility subset; original provider recordings must be obtained separately. No new software or data license is granted by this index. Earlier versions and rights restrictions remain in effect.
+
+## Appendix AW — FBG integral and cap-frontier resources
+
+- [Ghassan Malkawi — V109/V110 reproducibility companion](../reproduction/fbg_increment_frontier_v110/README.md)
+- [Original source DOI and SHA-256](../reproduction/fbg_increment_frontier_v110/SOURCE.json)
+- [Executed replay receipt](../reproduction/fbg_increment_frontier_v110/REPLAY_RECEIPT.json)
+
+The new route is a recorded-grid diagnostic, not a new calculator release or physical calibration. The V108 index above remains historical.

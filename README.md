@@ -34,3 +34,7 @@ All demonstrations use synthetic or user-supplied inputs. No private manuscript,
 ## Application title update — 13 December 2026
 
 The application header and browser tab display the full manuscript title, **Sharp Bounds for Sampled Motion and Force–Displacement Integrals with Missing Data and Bounded Errors**, with no personal name displayed inside the interface. The application version and embedded calculation scripts, data examples and workbook are unchanged. The named URL remains a compatibility alias. The original executed QA receipt is retained at its historical hash; this update is verified by exact source comparison, not a fresh numerical or live Pages test. See [title-update verification](results/APP_TITLE_UPDATE_QA.json).
+
+## FBG increment-constrained integral and cap-frontier replay — 16 December 2026
+
+[**Ghassan Malkawi — Appendix AW reproducibility companion (V109/V110)**](reproduction/fbg_increment_frontier_v110/README.md). This scoped public route provides the computation, protocol, exact source identifiers, derived ledgers and executed replay receipt for the static FBG calibration-table analysis. Obtain original inputs from the provider separately. The calculator and earlier V108 resources are unchanged; no physical calibration, full all-source replay or new software license is claimed.

@@ -31,3 +31,7 @@ Fantetti, A.; Botto, D.; Schwingshackl, C.; Zucca, S. (2024). Dataset of contact
 | Marques (2019/2020) | https://doi.org/10.17632/y7jkjt9jjf.1 and https://doi.org/10.17632/y7jkjt9jjf.4 | V1 gain diagnostic and optional V4 lineage; V4 public record CC BY 4.0, V1 archived provider evidence records CC BY 4.0. No original data/software or detailed decision ledger distributed. |
 
 Use the per-route READMEs and original source citations. This synchronization does not transfer any error budget, establish physical calibration or clear restricted original-data access. No original third-party raw files have been added.
+
+## FBG incremental integral and cap-frontier companion (16 December 2026)
+
+Violakis, G.; Vardakis, N.; Polygerinos, P. (2026), Zenodo v1, [10.5281/zenodo.19915814](https://doi.org/10.5281/zenodo.19915814). The preserved provider metadata records CC BY 4.0; the official file listing matches the retained source MD5. Appendix AW uses only `Load_Values.ods` from `Force_calibration_perpendicular.zip` for the numerical integral and cap analysis; separate indentation and angle inputs are optional structural checks, not paired calibration. [Exact input names and hashes](../reproduction/fbg_increment_frontier_v110/SOURCE.json) and [replay instructions](../reproduction/fbg_increment_frontier_v110/README.md) are provided. No original archive or workbook is redistributed. Derived ledgers are attributed to the source; no change to held EPFL, ETH or Skrede material.
